@@ -1,0 +1,95 @@
+{
+  "version": "3.0",
+  "updatedAt": "2026-06-04",
+  "scoringModel": "weighted",
+  "target": "visual-innovation-signal",
+  "ownerContext": "外观设计师 — 追踪消费电子视觉创新、材料工艺、形态突破",
+  "dimensions": [
+    {
+      "name": "recognition",
+      "cnName": "识别度",
+      "weight": 0.30,
+      "maxScore": 10,
+      "priority": 1,
+      "logic": "产品外观是否一眼可辨、具有品牌辨识度。外观设计师最核心的关注点"
+    },
+    {
+      "name": "paradigmShift",
+      "cnName": "范式变化",
+      "weight": 0.25,
+      "maxScore": 10,
+      "priority": 2,
+      "logic": "是否开创了新的产品形态或交互方式。形态突破是视觉创新的最高层级"
+    },
+    {
+      "name": "cmfInnovation",
+      "cnName": "CMF创新",
+      "weight": 0.20,
+      "maxScore": 10,
+      "priority": 3,
+      "logic": "颜色、材料、工艺是否有突破。CMF是外观设计师的日常工作语言"
+    },
+    {
+      "name": "transferability",
+      "cnName": "可迁移性",
+      "weight": 0.15,
+      "maxScore": 10,
+      "priority": 4,
+      "logic": "设计创新能否迁移到其他产品/行业。可迁移性强的设计具有更大的行业影响力"
+    },
+    {
+      "name": "diffusionPotential",
+      "cnName": "扩散潜力",
+      "weight": 0.10,
+      "maxScore": 10,
+      "priority": 5,
+      "logic": "该设计是否会被行业跟随、成为趋势。扩散是结果而非前提"
+    }
+  ],
+  "thresholds": {
+    "inclusion": 60,
+    "strongSignal": 75,
+    "coreDimensionMin": 6,
+    "visualDrivenMin": {
+      "recognition": 5,
+      "cmfInnovation": 4,
+      "description": "外观驱动型产品的最低门槛：识别度≥5 且 CMF创新≥4"
+    }
+  },
+  "categoryRules": {
+    "accessory": {
+      "visualDrivenOnly": true,
+      "description": "充电配件类只收录有明显外观亮点的产品（如新工艺、新形态），纯参数升级不录",
+      "examples": {
+        "include": "闪极赛博朋克透明外壳充电器、何同学联名指尖充电头、贝尔金温润手感充电盒",
+        "exclude": "100W氮化镓充电器（仅功率升级）、普通数据线、常规移动电源"
+      }
+    }
+  },
+  "calculation": {
+    "maxTotalScore": 100,
+    "formula": "sum(dimensionScore × weight)"
+  },
+  "changelog": [
+    {
+      "version": "3.0",
+      "date": "2026-06-04",
+      "changes": [
+        "target 从 mass-market-hit 改为 visual-innovation-signal",
+        "新增 ownerContext 字段",
+        "dimensions 按 priority 重新排序，权重调整：recognition 0.30、paradigmShift 0.25、cmfInnovation 0.20、transferability 0.15、diffusionPotential 0.10",
+        "各维度 logic 描述重写，适配外观设计师视角",
+        "thresholds 新增 visualDrivenMin 门槛",
+        "新增 categoryRules，含 accessory 品类规则",
+        "新增 changelog 数组"
+      ]
+    },
+    {
+      "version": "2.0",
+      "date": "2026-05-28",
+      "changes": [
+        "初始版本，面向大众市场爆款信号"
+      ]
+    }
+  ]
+}

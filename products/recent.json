@@ -1,0 +1,249 @@
+[
+  {
+    "id": "huawei-nova16-ultra-20260604",
+    "brand": "华为",
+    "category": "phone",
+    "title": "华为 nova 16 Ultra — 素皮玻璃拼接背板，幻彩贝母全息纹理",
+    "summary": "nova系列十周年里程碑之作，采用独家素皮+玻璃拼接背板，一体化成型工艺让玻璃清透与素皮细腻相互交融。幻彩贝母配色引入全息逐浪纹理，色彩随光线呈现丰富层次。丝绒AG玻璃背板（Pro版），航空级铝合金中框，昆仑玻璃+纳米镀晶工艺，2.5D利落直屏四等边设计。",
+    "constraintChange": "独家素皮+玻璃拼接背板一体化成型工艺，幻彩贝母全息逐浪纹理，丝绒AG玻璃，昆仑玻璃+纳米镀晶工艺",
+    "time": "2026-06-01 14:30",
+    "score": 72.5,
+    "confidence": 86,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 20,
+      "paradigmShift": 18,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 2.0,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.72
+    },
+    "visTotal": 6.84,
+    "facts": [
+      "发布时间：2026年6月1日",
+      "nova系列十周年里程碑之作",
+      "独家素皮+玻璃拼接背板，一体化成型工艺",
+      "幻彩贝母配色引入全息逐浪纹理",
+      "晴空蓝、幻彩贝母、天际白、星空黑四色",
+      "丝绒AG玻璃背板（Pro版）",
+      "航空级铝合金金属中框，整机刚度提升20%",
+      "昆仑玻璃+纳米镀晶工艺，10倍耐摔防护",
+      "2.5D利落直屏四等边设计",
+      "业界独家2亿像素红枫影像系统",
+      "麒麟9010S旗舰芯片，鸿蒙OS 6.1",
+      "7000mAh巨鲸电池+100W超级快充",
+      "售价3899元起"
+    ],
+    "analysis": {
+      "whyItMatters": "素皮+玻璃拼接背板的一体化成型工艺代表手机CMF设计新方向，幻彩贝母全息逐浪纹理在消费级产品上实现光学变色效果，昆仑玻璃+纳米镀晶工艺将耐用性提升到10倍",
+      "transferability": "素皮玻璃拼接工艺可迁移到平板、笔记本等品类，全息纹理工艺可拓展到全产品线",
+      "risk": "3899元起售价定位中高端，但素皮玻璃拼接的长期耐久性待验证"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为nova16系列发布会",
+      "url": "https://consumer.huawei.com/cn/phones/nova16-ultra/",
+      "capturedAt": "2026-06-01T14:30:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "IT之家报道",
+        "url": "https://www.ithome.com/0/860/103.htm",
+        "supports": [
+          "product_exists",
+          "design",
+          "cmf_process",
+          "materials"
+        ]
+      }
+    ],
+    "tags": [
+      "nova 16 Ultra",
+      "素皮玻璃拼接",
+      "幻彩贝母",
+      "全息逐浪纹理",
+      "丝绒AG玻璃",
+      "昆仑玻璃"
+    ],
+    "image": "https://aka.doubaocdn.com/s/xgeT1wXg4a",
+    "duplicateOf": null,
+    "createdAt": "2026-06-04T22:00:00+08:00",
+    "updatedAt": "2026-06-04T22:00:00+08:00",
+    "url": "https://consumer.huawei.com/cn/phones/nova16-ultra/"
+  },
+  {
+    "id": "rog-computex2026-20th-20260604",
+    "brand": "ROG",
+    "category": "gaming",
+    "title": "ROG COMPUTEX 2026 20周年全系 — 澈影透Crystal Lens+睅金光Radiant Gold",
+    "summary": "ROG 20周年全系新品发布，推出专属四色视觉体系：影曜黑、ROG红、澈影透(Crystal Lens)透明设计、睅金光(Radiant Gold)金色工艺。旗舰产品包括：夜神Astral RTX 5090Dv2 20周年版（机身整合曲面AMOLED屏+液态金属导热+800W双路供电）、Ally X20掌机（半透明黑金外壳+7.4英寸120Hz OLED屏）、龙鳞2 Extreme 20周年版鼠标（24K镀金+半透明外壳）、GR20开放式机箱等。",
+    "constraintChange": "澈影透(Crystal Lens)透明设计语言体系化应用，睅金光(Radiant Gold)金色工艺，曲面AMOLED屏集成到显卡机身，液态金属导热",
+    "time": "2026-06-01 17:00",
+    "score": 76.8,
+    "confidence": 86,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 22,
+      "paradigmShift": 20,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 2.2,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.8
+    },
+    "visTotal": 7.12,
+    "facts": [
+      "发布时间：2026年6月1日COMPUTEX展前发布会",
+      "ROG品牌成立20周年全系纪念版",
+      "专属四色体系：影曜黑、ROG红、澈影透、睅金光",
+      "澈影透(Crystal Lens)透明设计语言",
+      "睅金光(Radiant Gold)金色工艺",
+      "夜神Astral RTX 5090Dv2 20周年版显卡",
+      "显卡机身整合巨型曲面AMOLED屏，支持3D视觉效果",
+      "GPU芯片表面覆盖液态金属导热膏",
+      "双路供电解锁800W功耗上限",
+      "Ally X20掌机半透明黑金外壳+金色按键",
+      "7.4英寸120Hz OLED屏，峰值亮度1400尼特",
+      "配套ROG XREAL R1 20周年限量AR眼镜",
+      "雷神3代3000W铛金牌电源（磁吸式可折叠OLED屏）"
+    ],
+    "analysis": {
+      "whyItMatters": "澈影透(Crystal Lens)透明设计语言体系化应用到全产品线，代表电竞硬件视觉设计从单一产品创新到全系统一设计语言的范式转变。曲面AMOLED屏集成到显卡机身是PC硬件形态突破，液态金属导热代表散热工艺前沿",
+      "transferability": "澈影透透明设计语言可迁移到其仗电竞/科技品牌，AMOLED屏集成到硬件设备可拓展到更多PC组件",
+      "risk": "20周年限量版定价极高，普及门槛高"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "ROG COMPUTEX 2026发布会",
+      "url": "https://rog.asus.com/",
+      "capturedAt": "2026-06-01T17:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "IT之家报道",
+        "url": "https://www.ithome.com/0/958/765.htm",
+        "supports": [
+          "product_exists",
+          "design",
+          "cmf_process",
+          "materials"
+        ]
+      },
+      {
+        "tier": "tier1_media",
+        "name": "快科技报道",
+        "url": "http://m.toutiao.com/group/7646624955194442275/",
+        "supports": [
+          "product_exists",
+          "specs",
+          "design"
+        ]
+      }
+    ],
+    "tags": [
+      "ROG 20周年",
+      "澈影透",
+      "Crystal Lens",
+      "睅金光",
+      "Radiant Gold",
+      "AMOLED显卡",
+      "液态金属",
+      "半透明设计"
+    ],
+    "image": "https://aka.doubaocdn.com/s/pyVM1wXg5f",
+    "duplicateOf": null,
+    "createdAt": "2026-06-04T22:00:00+08:00",
+    "updatedAt": "2026-06-04T22:00:00+08:00",
+    "url": "https://rog.asus.com/"
+  },
+  {
+    "id": "ninebot-2026new-20260604",
+    "brand": "九号Ninebot",
+    "category": "vehicle",
+    "title": "九号 2026四款新车 — N1声光电酷玩电摩+AXC车架下放M3",
+    "summary": "九号连发四款新车：N1系列（行业首创多车互联音乐派对、模拟音浪、动态灵动灯效、音乐律动玩法），M1系列（都市通勤专业电摩，3900W电机+100km续航），全新M3系列（AXC车架技术首次下放，扭转刚度提升32%/纵向刚度提升42%），Fz5（城市猎装电动自行车，220mm超高离地间隙）。N1无畏契约联名款同步亮相。",
+    "constraintChange": "行业首创多车互联声光电系统，AXC车架技术首次下放到中端电摩，动态灵动灯效+音乐律动交互",
+    "time": "2026-05-29 20:00",
+    "score": 68.5,
+    "confidence": 82,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 18,
+      "paradigmShift": 18,
+      "cmfInnovation": 16,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 1.8,
+      "transferability": 1.12,
+      "cmfInnovation": 0.96,
+      "paradigmShift": 0.72
+    },
+    "visTotal": 6.28,
+    "facts": [
+      "发布时间：2026年5月29日",
+      "九号2026新品发布会连发四款新车",
+      "N1系列：行业首创多车互联音乐派对",
+      "N1支持模拟音浪、动态灵动灯效、音乐律动",
+      "全系标配4.3英寸智驾彩屏",
+      "N1无畏契约联名款同步亮相",
+      "M1系列：3900W电机+100km全速真续航",
+      "M1首发双通道阀式ABS",
+      "M3系列：AXC车架技术首次下放",
+      "M3扭转刚度提升32%，纵向刚度提升42%",
+      "Fz5：220mm超高离地间隙+12寸高抓地宽胎",
+      "智能碳晶二代电池，3年原厂换新质保"
+    ],
+    "analysis": {
+      "whyItMatters": "多车互联声光电系统将电动车从代步工具升级为社交玩乐平台，AXC车架技术下放到中端电摩代表高端制造工艺普及化",
+      "transferability": "声光电交互系统可迁移到其他智能出行设备，AXC车架技术可拓展到更多车型",
+      "risk": "声光电功能属于锦上添花，核心驾控体验仍需市场验证"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "新京报报道",
+      "url": "http://m.toutiao.com/group/7645303749712118324/",
+      "capturedAt": "2026-05-29T20:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "媒体报道",
+        "url": "http://m.toutiao.com/group/7645674506589176374/",
+        "supports": [
+          "product_exists",
+          "design",
+          "specs"
+        ]
+      }
+    ],
+    "tags": [
+      "九号",
+      "N1声光电",
+      "AXC车架",
+      "音乐律动",
+      "无畏契约联名",
+      "智能碳晶电池"
+    ],
+    "image": "https://aka.doubaocdn.com/s/UfyR1wXg5V",
+    "duplicateOf": null,
+    "createdAt": "2026-06-04T22:00:00+08:00",
+    "updatedAt": "2026-06-04T22:00:00+08:00",
+    "url": "https://www.ninebot.com/"
+  }
+]

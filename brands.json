@@ -1,0 +1,555 @@
+{
+  "lastUpdated": "2026-06-04",
+  "sourcePriority": {
+    "description": "信息源优先级：官方 > 权威科技媒体 > 行业媒体",
+    "tier1_official": "品牌官方发布渠道（官网新闻中心、官方微博/公众号）",
+    "tier2_tech_media": "权威科技媒体首发报道（36氪、爱范儿、IT之家、The Verge、The Verge中文）",
+    "tier3_industry": "行业垂直媒体（充电头网、音频应用、无人机之家）",
+    "block_list": [
+      "今日头条自媒体",
+      "百家号",
+      "搜狐号",
+      "网易号",
+      "企鹅号",
+      "知乎专栏转载",
+      "微信公众号转载"
+    ],
+    "visualDrivenRule": "外观驱动优先：必须具有外观亮点（CMF创新/形态创新/识别度突破）才收录，纯功能参数升级不录"
+  },
+  "brands": [
+    {
+      "name": "小米汽车",
+      "nameEn": "Xiaomi Auto",
+      "category": "car",
+      "type": "智能电动车",
+      "officialSources": [
+        "https://www.mi.com/news",
+        "https://auto.mi.com/news",
+        "雷军微博"
+      ],
+      "searchKeywords": "小米汽车 新品 发布 设计 site:mi.com OR site:auto.mi.com"
+    },
+    {
+      "name": "特斯拉",
+      "nameEn": "Tesla",
+      "category": "car",
+      "type": "智能电动车",
+      "officialSources": [
+        "https://www.tesla.cn/about/news",
+        "https://ir.tesla.com"
+      ],
+      "searchKeywords": "特斯拉 新品 发布 设计 site:tesla.cn"
+    },
+    {
+      "name": "享界",
+      "nameEn": "Stelato",
+      "category": "car",
+      "type": "华为智选智能电动车",
+      "officialSources": [
+        "https://www.stelato.com",
+        "华为官方"
+      ],
+      "searchKeywords": "享界 S9 新品 发布 设计 site:stelato.com OR site:huawei.com"
+    },
+    {
+      "name": "华为",
+      "nameEn": "Huawei",
+      "category": "phone",
+      "type": "智能手机/笔记本/可穿戴",
+      "officialSources": [
+        "https://consumer.huawei.com/cn/press/",
+        "华为官方微博"
+      ],
+      "searchKeywords": "华为 新品 发布 设计 site:consumer.huawei.com"
+    },
+    {
+      "name": "OPPO",
+      "nameEn": "OPPO",
+      "category": "phone",
+      "type": "智能手机",
+      "officialSources": [
+        "https://www.oppo.com/cn/newsroom",
+        "OPPO官方微博"
+      ],
+      "searchKeywords": "OPPO 新品 发布 设计 site:oppo.com"
+    },
+    {
+      "name": "三星",
+      "nameEn": "Samsung",
+      "category": "phone",
+      "type": "智能手机",
+      "officialSources": [
+        "https://news.samsung.com/cn",
+        "https://www.samsung.com/cn"
+      ],
+      "searchKeywords": "三星 新品 发布 设计 site:news.samsung.com OR site:samsung.com"
+    },
+    {
+      "name": "联想moto",
+      "nameEn": "Motorola",
+      "category": "phone",
+      "type": "折叠屏手机",
+      "officialSources": [
+        "https://www.motorola.com.cn",
+        "联想官方"
+      ],
+      "searchKeywords": "moto razr 新品 发布 设计 site:motorola.com.cn"
+    },
+    {
+      "name": "Nothing",
+      "nameEn": "Nothing",
+      "category": "phone",
+      "type": "透明设计手机/耳机",
+      "monitored": true,
+      "officialSources": [
+        "https://nothing.tech/blog",
+        "Nothing官方Twitter"
+      ],
+      "searchKeywords": "Nothing 手机 新品 发布 设计 site:nothing.tech"
+    },
+    {
+      "name": "Ulefone",
+      "nameEn": "Ulefone",
+      "category": "phone",
+      "type": "三防手机/热成像手机",
+      "officialSources": [
+        "https://www.ulefone.com",
+        "Ulefone官方"
+      ],
+      "searchKeywords": "Ulefone 三防手机 热成像 新品 发布 设计 site:ulefone.com"
+    },
+    {
+      "name": "索尼",
+      "nameEn": "Sony",
+      "category": "audio",
+      "type": "头戴降噪耳机",
+      "officialSources": [
+        "https://www.sony.com.cn/news",
+        "https://www.sony.com/electronics"
+      ],
+      "searchKeywords": "索尼 耳机 新品 发布 设计 site:sony.com"
+    },
+    {
+      "name": "韶音",
+      "nameEn": "Shokz",
+      "category": "audio",
+      "type": "骨传导耳机",
+      "officialSources": [
+        "https://www.shokz.com.cn",
+        "韶音官方微博"
+      ],
+      "searchKeywords": "韶音 Shokz 新品 发布 设计 site:shokz.com"
+    },
+    {
+      "name": "微软",
+      "nameEn": "Microsoft",
+      "category": "smart",
+      "type": "二合一PC",
+      "officialSources": [
+        "https://news.microsoft.com",
+        "https://www.microsoft.com/zh-cn/surface"
+      ],
+      "searchKeywords": "微软 Surface 新品 发布 设计 site:microsoft.com"
+    },
+    {
+      "name": "追觅",
+      "nameEn": "Dreame",
+      "category": "robot",
+      "type": "洗地机/扫地机器人",
+      "officialSources": [
+        "https://www.dreame.com",
+        "追觅官方微博"
+      ],
+      "searchKeywords": "追觅 Dreame 新品 发布 设计 site:dreame.com"
+    },
+    {
+      "name": "石头科技",
+      "nameEn": "Roborock",
+      "category": "robot",
+      "type": "扫地机器人",
+      "officialSources": [
+        "https://www.roborock.com",
+        "石头科技官方微博"
+      ],
+      "searchKeywords": "石头 Roborock 扫地机器人 新品 发布 设计 site:roborock.com"
+    },
+    {
+      "name": "科沃斯",
+      "nameEn": "Ecovacs",
+      "category": "robot",
+      "type": "扫地机器人",
+      "officialSources": [
+        "https://www.ecovacs.com/cn/news",
+        "科沃斯官方微博"
+      ],
+      "searchKeywords": "科沃斯 Ecovacs DEEBOT 新品 发布 设计 site:ecovacs.com"
+    },
+    {
+      "name": "云鲸",
+      "nameEn": "Narwal",
+      "category": "robot",
+      "type": "扫地机器人",
+      "officialSources": [
+        "https://www.narwal.com",
+        "云鲸官方微博"
+      ],
+      "searchKeywords": "云鲸 Narwal 扫地机器人 新品 发布 设计 site:narwal.com"
+    },
+    {
+      "name": "库犸科技",
+      "nameEn": "Mammotion",
+      "category": "lawn",
+      "type": "智能割草机器人",
+      "officialSources": [
+        "https://www.mammotion.com",
+        "Mammotion官方"
+      ],
+      "searchKeywords": "库犸 Mammotion Luba 割草机器人 新品 发布 设计 site:mammotion.com"
+    },
+    {
+      "name": "Segway割草机",
+      "nameEn": "Segway Navimow",
+      "category": "lawn",
+      "type": "无边界割草机器人",
+      "officialSources": [
+        "https://www.segway.com/navimow",
+        "Segway官方"
+      ],
+      "searchKeywords": "Segway Navimow 割草机器人 新品 发布 设计 site:segway.com"
+    },
+    {
+      "name": "Worx割草机",
+      "nameEn": "Worx Landroid",
+      "category": "lawn",
+      "type": "智能割草机器人",
+      "officialSources": [
+        "https://www.worx.com",
+        "Worx官方"
+      ],
+      "searchKeywords": "Worx Landroid 割草机器人 新品 发布 设计 site:worx.com"
+    },
+    {
+      "name": "Beatbot",
+      "nameEn": "Beatbot",
+      "category": "pool",
+      "type": "泳池清洁机器人",
+      "officialSources": [
+        "https://beatbot.com",
+        "Beatbot官方"
+      ],
+      "searchKeywords": "Beatbot AquaSense 泳池机器人 新品 发布 设计 site:beatbot.com"
+    },
+    {
+      "name": "Aiper",
+      "nameEn": "Aiper",
+      "category": "pool",
+      "type": "泳池清洁机器人",
+      "officialSources": [
+        "https://www.aiper.com",
+        "Aiper官方"
+      ],
+      "searchKeywords": "Aiper 泳池机器人 新品 发布 设计 site:aiper.com"
+    },
+    {
+      "name": "Bluetti",
+      "nameEn": "Bluetti",
+      "category": "power",
+      "type": "户外储能电站",
+      "officialSources": [
+        "https://www.bluettipower.com",
+        "Bluetti官方"
+      ],
+      "searchKeywords": "Bluetti 铂陆帝 户外电源 新品 发布 设计 site:bluettipower.com"
+    },
+    {
+      "name": "正浩",
+      "nameEn": "EcoFlow",
+      "category": "power",
+      "type": "户外电源/储能",
+      "officialSources": [
+        "https://www.ecoflow.com",
+        "正浩官方"
+      ],
+      "searchKeywords": "正浩 EcoFlow 户外电源 新品 发布 设计 site:ecoflow.com"
+    },
+    {
+      "name": "Oura",
+      "nameEn": "Oura",
+      "category": "wearable",
+      "type": "智能戒指",
+      "officialSources": [
+        "https://ouraring.com",
+        "Oura官方"
+      ],
+      "searchKeywords": "Oura Ring 智能戒指 新品 发布 设计 site:ouraring.com"
+    },
+    {
+      "name": "WHOOP",
+      "nameEn": "WHOOP",
+      "category": "wearable",
+      "type": "无屏健康手环",
+      "officialSources": [
+        "https://www.whoop.com",
+        "WHOOP官方"
+      ],
+      "searchKeywords": "WHOOP 健康手环 新品 发布 设计 site:whoop.com"
+    },
+    {
+      "name": "佳明",
+      "nameEn": "Garmin",
+      "category": "wearable",
+      "type": "运动手表/健康穿戴",
+      "officialSources": [
+        "https://www.garmin.com.cn",
+        "佳明官方"
+      ],
+      "searchKeywords": "佳明 Garmin 运动手表 新品 发布 设计 site:garmin.com.cn"
+    },
+    {
+      "name": "极米",
+      "nameEn": "XGIMI",
+      "category": "projector",
+      "type": "智能投影仪",
+      "officialSources": [
+        "https://www.xgimi.com",
+        "极米官方微博"
+      ],
+      "searchKeywords": "极米 XGIMI 投影仪 新品 发布 设计 site:xgimi.com"
+    },
+    {
+      "name": "坚果",
+      "nameEn": "JMGO",
+      "category": "projector",
+      "type": "智能投影仪",
+      "officialSources": [
+        "https://www.jmgo.com",
+        "坚果官方微博"
+      ],
+      "searchKeywords": "坚果 JMGO 投影仪 新品 发布 设计 site:jmgo.com"
+    },
+    {
+      "name": "玩家国度",
+      "nameEn": "ROG ASUS",
+      "category": "gaming",
+      "type": "电竞笔记本/显示器/外设",
+      "officialSources": [
+        "https://rog.asus.com",
+        "ROG官方微博"
+      ],
+      "searchKeywords": "ROG 玩家国度 电竞 新品 发布 设计 site:asus.com"
+    },
+    {
+      "name": "九号",
+      "nameEn": "Ninebot",
+      "category": "mobility",
+      "type": "电动车/电摩",
+      "officialSources": [
+        "https://www.ninebot.cn",
+        "九号官方微博"
+      ],
+      "searchKeywords": "九号 Ninebot 新品 发布 设计 site:ninebot.cn"
+    },
+    {
+      "name": "小牛",
+      "nameEn": "NIU",
+      "category": "mobility",
+      "type": "电动车",
+      "officialSources": [
+        "https://www.niu.com",
+        "小牛官方微博"
+      ],
+      "searchKeywords": "小牛 NIU 新品 发布 设计 site:niu.com"
+    },
+    {
+      "name": "安克",
+      "nameEn": "Anker",
+      "category": "accessory",
+      "type": "无线充/充电器",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.anker.com/about/press",
+        "安克官方微博"
+      ],
+      "searchKeywords": "安克 Anker 新品 发布 设计 site:anker.com"
+    },
+    {
+      "name": "倍思",
+      "nameEn": "Baseus",
+      "category": "accessory",
+      "type": "三合一无线充/伸缩线充",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.baseus.com",
+        "倍思官方微博"
+      ],
+      "searchKeywords": "倍思 Baseus 新品 发布 设计 site:baseus.com"
+    },
+    {
+      "name": "绿联",
+      "nameEn": "UGREEN",
+      "category": "accessory",
+      "type": "扩展坞/屏显充电器",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.ugreen.com",
+        "绿联官方微博"
+      ],
+      "searchKeywords": "绿联 UGREEN 新品 发布 设计 site:ugreen.com"
+    },
+    {
+      "name": "贝尔金",
+      "nameEn": "Belkin",
+      "category": "accessory",
+      "type": "MagSafe无线充",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.belkin.com/about/press",
+        "贝尔金官方"
+      ],
+      "searchKeywords": "贝尔金 Belkin 新品 发布 设计 site:belkin.com"
+    },
+    {
+      "name": "酷态科",
+      "nameEn": "CUKTECH",
+      "category": "accessory",
+      "type": "快充充电宝",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.cuktech.com",
+        "酷态科官方微博"
+      ],
+      "searchKeywords": "酷态科 CUKTECH 新品 发布 设计 site:cuktech.com"
+    },
+    {
+      "name": "罗马仕",
+      "nameEn": "ROMOSS",
+      "category": "accessory",
+      "type": "大容量充电宝",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.romoss.com",
+        "罗马仕官方微博"
+      ],
+      "searchKeywords": "罗马仕 ROMOSS 新品 发布 设计 site:romoss.com"
+    },
+    {
+      "name": "闪极",
+      "nameEn": "Sharge",
+      "category": "accessory",
+      "type": "复古设计充电器",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.sharge.com",
+        "闪极官方微博"
+      ],
+      "searchKeywords": "闪极 Sharge 新品 发布 设计 site:sharge.com"
+    },
+    {
+      "name": "优越者",
+      "nameEn": "UNITEK",
+      "category": "accessory",
+      "type": "扩展坞/数据线",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.unitek.com",
+        "优越者官方"
+      ],
+      "searchKeywords": "优越者 UNITEK 新品 发布 设计 site:unitek.com"
+    },
+    {
+      "name": "维奥技术",
+      "nameEn": "VEOUT",
+      "category": "accessory",
+      "type": "便携显示器",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.veout.com",
+        "维奥技术官方"
+      ],
+      "searchKeywords": "维奥技术 VEOUT 新品 发布 设计 site:veout.com"
+    },
+    {
+      "name": "艾欧提",
+      "nameEn": "iOttie",
+      "category": "accessory",
+      "type": "车载无线充",
+      "visualDrivenOnly": true,
+      "officialSources": [
+        "https://www.iottie.com"
+      ],
+      "searchKeywords": "iOttie 新品 发布 设计 site:iottie.com"
+    },
+    {
+      "name": "大疆",
+      "nameEn": "DJI",
+      "category": "camera",
+      "type": "无人机/手持云台",
+      "officialSources": [
+        "https://www.dji.com/cn/news",
+        "大疆官方微博"
+      ],
+      "searchKeywords": "大疆 DJI 新品 发布 设计 site:dji.com"
+    },
+    {
+      "name": "影石",
+      "nameEn": "Insta360",
+      "category": "camera",
+      "type": "全景相机/运动相机",
+      "officialSources": [
+        "https://www.insta360.com",
+        "影石官方微博"
+      ],
+      "searchKeywords": "影石 Insta360 新品 发布 设计 site:insta360.com"
+    },
+    {
+      "name": "GoPro",
+      "nameEn": "GoPro",
+      "category": "camera",
+      "type": "运动相机",
+      "officialSources": [
+        "https://gopro.com/newsroom"
+      ],
+      "searchKeywords": "GoPro 新品 发布 设计 site:gopro.com"
+    },
+    {
+      "name": "Teenage Engineering",
+      "nameEn": "Teenage Engineering",
+      "category": "audio",
+      "type": "模块化音频设备/极致工业设计",
+      "monitored": true,
+      "visualDrivenOnly": true
+    },
+    {
+      "name": "Dyson",
+      "nameEn": "Dyson",
+      "category": "smart",
+      "type": "创新家电/工程美学",
+      "monitored": true,
+      "visualDrivenOnly": true
+    },
+    {
+      "name": "B&O",
+      "nameEn": "Bang & Olufsen",
+      "category": "audio",
+      "type": "高端音频/北欧设计",
+      "monitored": true,
+      "visualDrivenOnly": true
+    }
+  ],
+  "categories": {
+    "car": "🚗 汽车",
+    "phone": "📱 手机/平板",
+    "wearable": "⌚ 可穿戴",
+    "audio": "🎧 音频",
+    "smart": "🏠 智能家居",
+    "robot": "🤖 扫地机器人",
+    "lawn": "🌿 割草机器人",
+    "pool": "🏊 泳池设备",
+    "power": "🔋 便携储能",
+    "projector": "📽️ 智能投影",
+    "gaming": "🎮 电竞设备",
+    "mobility": "🛴 出行工具",
+    "accessory": "🔌 充电配件",
+    "camera": "📷 影像设备"
+  }
+}

@@ -1,0 +1,1037 @@
+{
+  "lastUpdated": "2026-05-21",
+  "products": [
+    {
+      "id": "xiaomi-yu7-gt-20260521",
+      "brand": "小米汽车",
+      "category": "car",
+      "title": "小米YU7 GT — 纯血GT跑车级SUV，38.99万元",
+      "desc": "2026年5月21日，小米人车家全生态新品发布会发布。小米YU7 GT定位纯血GT跑车级SUV，有4大色系5款颜色，最大马力超1000PS，零百加速进入3秒级。三季度开始交付。",
+      "time": "2026-05-21 19:00",
+      "score": 94,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 24,
+        "cmfInnovation": 18,
+        "transferability": 14,
+        "diffusionPotential": 12
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com/auto",
+      "tags": [
+        "YU7 GT",
+        "跑车级SUV",
+        "千匹马力",
+        "小米汽车"
+      ],
+      "image": "",
+      "reason": "小米YU7 GT以千匹马力+3秒级零百加速进入高性能SUV市场，设计语言延续SU7的运动基因，5款配色覆盖不同用户群体。",
+      "duplicateOf": null
+    },
+    {
+      "id": "xiaomi-yu7-standard-20260521",
+      "brand": "小米汽车",
+      "category": "car",
+      "title": "小米YU7 标准版 — 真·标准版SUV，23.35万元",
+      "desc": "2026年5月21日发布，小米YU7真·标准版定位亲民市场，小电池、低定价策略。与YU7 GT同场发布，形成高低搭配的产品矩阵。",
+      "time": "2026-05-21 19:00",
+      "score": 88,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 20,
+        "cmfInnovation": 16,
+        "transferability": 14,
+        "diffusionPotential": 14
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com/auto",
+      "tags": [
+        "YU7标准版",
+        "亲民定价",
+        "SUV",
+        "小米汽车"
+      ],
+      "image": "",
+      "reason": "YU7标准版以23.35万元切入主流SUV市场，与GT版形成完整产品矩阵，覆盖从入门到高性能的不同需求。",
+      "duplicateOf": null
+    },
+    {
+      "id": "xiaomi-17-max-20260521",
+      "brand": "小米",
+      "category": "phone",
+      "title": "小米17 Max — 重新定义大屏标准版旗舰，4299元起",
+      "desc": "2026年5月21日发布，定位全方位升级大屏旗舰。6.9英寸2K屏幕，8000mAh电池，2亿像素主摄。国补到手价4299元起，首销4799元起。",
+      "time": "2026-05-21 19:00",
+      "score": 89,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 20,
+        "cmfInnovation": 17,
+        "transferability": 14,
+        "diffusionPotential": 12
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com",
+      "tags": [
+        "小米17 Max",
+        "大屏旗舰",
+        "2亿像素",
+        "8000mAh"
+      ],
+      "image": "",
+      "reason": "6.9英寸巨幕+8000mAh超大电池，小米在大屏手机市场的重磅产品。2亿像素主摄提升影像能力，国补后4299元起具有较强竞争力。",
+      "duplicateOf": null
+    },
+    {
+      "id": "xiaomi-band-10-pro-20260521",
+      "brand": "小米",
+      "category": "wearable",
+      "title": "小米手环10 Pro — 真彩大屏手环，399元",
+      "desc": "2026年5月21日发布，小米手环10 Pro首销标准版399元。搭载真彩大屏，支持更多运动模式和健康监测功能。",
+      "time": "2026-05-21 19:00",
+      "score": 78,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 14,
+        "cmfInnovation": 16,
+        "transferability": 16,
+        "diffusionPotential": 12
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com",
+      "tags": [
+        "小米手环",
+        "10 Pro",
+        "真彩大屏",
+        "399元"
+      ],
+      "image": "",
+      "reason": "小米手环系列迭代升级，真彩大屏提升视觉体验，399元定价保持性价比优势。",
+      "duplicateOf": null
+    },
+    {
+      "id": "xiaomi-earclip-earbuds-20260521",
+      "brand": "小米",
+      "category": "audio",
+      "title": "小米耳夹式耳机 — 首款耳夹形态耳机",
+      "desc": "2026年5月21日发布，小米首款耳夹式耳机，采用开放式设计，佩戴舒适，适合运动场景。与小米17 Max、YU7 GT同场发布。",
+      "time": "2026-05-21 19:00",
+      "score": 76,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 16,
+        "cmfInnovation": 16,
+        "transferability": 14,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com",
+      "tags": [
+        "耳夹式耳机",
+        "开放式",
+        "小米",
+        "运动耳机"
+      ],
+      "image": "",
+      "reason": "小米首次进入耳夹式耳机市场，开放式设计满足运动场景需求，与韶音、华为FreeClip形成竞争。",
+      "duplicateOf": null
+    },
+    {
+      "id": "ugreen-dxp4800gt-20260521",
+      "brand": "绿联",
+      "category": "accessory",
+      "title": "绿联DXP4800 GT — 双万兆NAS私有云，2463.1元起",
+      "desc": "2026年5月21日10:00京东首发，绿联NAS私有云新品DXP4800 GT。搭载AMD锐龙嵌入式R2514处理器（四核Zen+），4个3.5英寸盘位，双万兆网口，主打企业级存储能力。国补叠加平台优惠后到手价2463.1元起。",
+      "time": "2026-05-21 10:00",
+      "score": 85,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 20,
+        "cmfInnovation": 16,
+        "transferability": 14,
+        "diffusionPotential": 11
+      },
+      "source": "official",
+      "sourceName": "绿联官方/IT之家",
+      "url": "https://www.ugreen.com",
+      "tags": [
+        "DXP4800 GT",
+        "NAS私有云",
+        "双万兆",
+        "AMD处理器"
+      ],
+      "image": "",
+      "reason": "双万兆网口+AMD锐龙处理器，绿联NAS向专业级存储市场进军。2463.1元起售价在NAS市场具有竞争力。",
+      "duplicateOf": null
+    },
+    {
+      "id": "shokz-opendots2-20260521",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音OpenDots 2 — 金缮工艺耳夹耳机",
+      "desc": "2026年5月21日Shokz Day发布，延续动钛弧与不等距硅胶结构设计，搭载BassSphere 2.0低频聚合技术与杜比音效。三款配色：白金缮（七涂七烤锻光处理）、银雪松、黑芒星。定价1298元。",
+      "time": "2026-05-21 14:00",
+      "score": 84,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 16,
+        "cmfInnovation": 19,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenDots2",
+      "tags": [
+        "OpenDots 2",
+        "金缮工艺",
+        "耳夹耳机",
+        "七涂七烤"
+      ],
+      "image": "",
+      "reason": "将东方金缮修缮美学融入耳夹耳机CMF设计，七涂七烤缎光工艺呈现珠宝级质感，韶音开放式耳机产品线的重要迭代。",
+      "duplicateOf": null
+    },
+    {
+      "id": "shokz-opendots-air-20260521",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音OpenDots Air — 流星弧耳夹耳机",
+      "desc": "2026年5月21日Shokz Day发布，采用自研'流星弧'结构，柔软硅胶一体成型，内层0.28mm超薄钛片兼顾贴合度与支撑性。搭载BassSphere低频聚合技术与OpenBass 2.0+动态调音算法。两款配色：破晓紫、午夜黑。",
+      "time": "2026-05-21 14:00",
+      "score": 80,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 15,
+        "cmfInnovation": 17,
+        "transferability": 15,
+        "diffusionPotential": 11
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenDotsAir",
+      "tags": [
+        "OpenDots Air",
+        "流星弧结构",
+        "耳夹耳机",
+        "超薄钛片"
+      ],
+      "image": "",
+      "reason": "'流星弧'结构命名与造型设计，将耳夹耳机的佩戴舒适度与视觉辨识度同时提升，破晓紫配色瞄准年轻用户。",
+      "duplicateOf": null
+    },
+    {
+      "id": "shokz-openswim-pro2-20260521",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音OpenSwim Pro 2 — 50米级防水骨传导耳机",
+      "desc": "2026年5月21日Shokz Day发布，50米级深度防水（5ATM/IP68/IP69），内置64GB内存支持QQ音乐无线导入离线播放。首次引入游泳数据智能监测与语音播报，搭载6nm芯片与九轴传感器。双色交锋设计：琉璃海与鲸鱼灰。",
+      "time": "2026-05-21 14:00",
+      "score": 83,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 16,
+        "cmfInnovation": 18,
+        "transferability": 14,
+        "diffusionPotential": 11
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenSwimPro2",
+      "tags": [
+        "OpenSwim Pro 2",
+        "50米防水",
+        "骨传导",
+        "游泳耳机"
+      ],
+      "image": "",
+      "reason": "双色交锋的金属流动光泽设计，50米级防水树立游泳耳机新标杆，QQ音乐无线导入功能提升使用体验。",
+      "duplicateOf": null
+    },
+    {
+      "id": "rog-day-2026-20260521",
+      "brand": "玩家国度",
+      "category": "gaming",
+      "title": "ROG DAY 2026 — 20周年多款旗舰新品",
+      "desc": "2026年5月21日ROG DAY 2026举办，发布多款20周年纪念新品：ROG NUC 2026迷你主机（Intel Core Ultra HX Plus+RTX 5080）、ROG魔霸新锐2026（AMD锐龙9 8940HX/酷睿Ultra 7 255HX双平台）、ROG CROSSHAIR 2006复刻版主板、ROG幻刃DDR5 20周年版内存等。",
+      "time": "2026-05-21 14:00",
+      "score": 87,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 20,
+        "cmfInnovation": 17,
+        "transferability": 14,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "ROG官方",
+      "url": "https://rog.asus.com",
+      "tags": [
+        "ROG DAY",
+        "20周年",
+        "NUC 2026",
+        "魔霸新锐"
+      ],
+      "image": "",
+      "reason": "ROG 20周年庆典发布多款旗舰，NUC迷你主机性能升级，魔霸新锐双平台可选，复刻版主板致敬经典。",
+      "duplicateOf": null
+    },
+    {
+      "id": "insta360-luna-20260521",
+      "brand": "影石",
+      "category": "camera",
+      "title": "影石Insta360 Luna — 首款双摄云台相机",
+      "desc": "2026年5月，影石Insta360 Luna正式发布，这是品牌首款双摄云台相机，采用双摄外观设计，聚焦多项原创性技术。同期官宣李现成为Insta360云台相机全球代言人。",
+      "time": "2026-05-21 10:00",
+      "score": 86,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 20,
+        "cmfInnovation": 17,
+        "transferability": 14,
+        "diffusionPotential": 11
+      },
+      "source": "official",
+      "sourceName": "影石官方",
+      "url": "https://www.insta360.com",
+      "tags": [
+        "Insta360 Luna",
+        "双摄云台",
+        "李现代言",
+        "口袋相机"
+      ],
+      "image": "",
+      "reason": "影石首款云台相机产品，双摄设计对标大疆Osmo Pocket系列，李现代言提升品牌知名度，与大疆形成直接竞争。",
+      "duplicateOf": null
+    },
+    {
+      "id": "apple-iphone-fold-liquidmetal-20260519",
+      "brand": "Apple",
+      "category": "phone",
+      "title": "Apple iPhone Fold — 液态金属铰链+钛铝混合机身，折叠屏材料范式跃迁",
+      "desc": "苹果首款折叠iPhone定档2026年9月，采用液态金属(Liquidmetal)铰链实现近乎无折痕效果，机身使用改良版钛铝混合材质。液态金属通过压铸工艺提升耐用性，铰链良率约65%成为量产关键挑战。三星定制LTPO OLED柔性屏，富士康独家组装，首批订单700-800万台。仅推2款低调配色，复刻iPhone X策略。",
+      "time": "2026-09-01 00:00",
+      "score": 97,
+      "visBreakdown": {
+        "recognition": 23,
+        "paradigmShift": 28,
+        "cmfInnovation": 19,
+        "transferability": 14,
+        "diffusionPotential": 9
+      },
+      "source": "media",
+      "sourceName": "供应链综合消息",
+      "url": "https://www.sohu.com/a/942367196_122004016",
+      "tags": [
+        "液态金属",
+        "折叠屏",
+        "钛铝混合",
+        "铰链创新",
+        "材料范式"
+      ],
+      "image": "",
+      "reason": "液态金属从实验室材料首次走向消费电子大规模量产（700-800万台订单），这是材料约束的根本性变化。一旦苹果验证量产路径，液态金属将从铰链扩散到中框、表壳等全品类。同时钛铝混合工艺解决了纯钛成本过高的约束。",
+      "duplicateOf": null,
+      "constraintChange": "液态金属(Liquidmetal)从航天/医疗级材料首次进入消费电子大规模量产，打破折叠屏铰链材料约束；钛铝混合工艺降低纯钛成本约束"
+    },
+    {
+      "id": "3dprint-titanium-consumer-electronics-20260519",
+      "brand": "天工国际",
+      "category": "phone",
+      "title": "3D打印钛合金消费电子全面落地 — 2026关键节点，从形象工程走向结构标配",
+      "desc": "2026年被市场普遍视为3D打印钛合金在消费电子中全面落地的关键节点。天工国际与大族激光深化战略合作，围绕激光装备、3D打印技术及钛合金粉末材料在3C行业应用达成共识。苹果折叠屏或引爆3D打印浪潮，预计2027年成本追平CNC加工。钛合金产品销量同比增长14%，2025Q4大客户已开启新品批量供货。",
+      "time": "2026-05-19 10:00",
+      "score": 91,
+      "visBreakdown": {
+        "recognition": 15,
+        "paradigmShift": 26,
+        "cmfInnovation": 18,
+        "transferability": 15,
+        "diffusionPotential": 9
+      },
+      "source": "media",
+      "sourceName": "供应链/投资分析",
+      "url": "",
+      "tags": [
+        "3D打印",
+        "钛合金",
+        "供应链",
+        "成本下降",
+        "粉末冶金"
+      ],
+      "image": "",
+      "reason": "3D打印钛合金从'形象工程'走向'结构标配'是供应链层面的根本约束变化。当天工国际等供应商产能成熟后，钛合金中框/结构件的成本将大幅下降，中端产品也能使用钛合金，这将改变整个消费电子的CMF可能性空间。",
+      "duplicateOf": null,
+      "constraintChange": "3D打印钛合金成本从高端专属走向中端可及，预计2027年追平CNC加工成本，打开消费电子钛合金普及的供应链约束"
+    },
+    {
+      "id": "corning-ggc3-motorola-razr-fold-20260519",
+      "brand": "康宁",
+      "category": "phone",
+      "title": "康宁 Gorilla Glass Ceramic 3 — 玻璃陶瓷材料首次商用，抗摔性提升75%",
+      "desc": "康宁发布第三代大猩猩玻璃陶瓷(Gorilla Glass Ceramic 3)，系列中抗跌落性能最强的材料，已在摩托罗拉razr fold大折叠手机首发商用。razr fold展开厚度仅4.6mm，闭合9.9mm。实测1米跌落无划痕。玻璃陶瓷材料兼具玻璃的透光性和陶瓷的强度，是盖板材料的重要约束突破。",
+      "time": "2025-03-03 10:00",
+      "score": 88,
+      "visBreakdown": {
+        "recognition": 14,
+        "paradigmShift": 22,
+        "cmfInnovation": 18,
+        "transferability": 16,
+        "diffusionPotential": 8
+      },
+      "source": "media",
+      "sourceName": "PChome/康宁官方",
+      "url": "",
+      "tags": [
+        "玻璃陶瓷",
+        "康宁",
+        "折叠屏",
+        "材料商用",
+        "抗摔"
+      ],
+      "image": "",
+      "reason": "玻璃陶瓷(Glass Ceramic)是盖板材料从'要么透光要么耐摔'到'既透光又耐摔'的约束突破。康宁GGC3首次商用标志着这种材料从实验室走向量产。一旦成本下降，将改变所有消费电子的盖板设计约束。",
+      "duplicateOf": null,
+      "constraintChange": "玻璃陶瓷材料首次商用化，打破'透光性vs耐摔性'的二元约束，盖板可以同时做到又薄又强"
+    },
+    {
+      "id": "nothing-phone3-transparent-design-20260519",
+      "brand": "Nothing",
+      "category": "phone",
+      "title": "Nothing Phone (3) — 透明设计语言系统3.0，多层结构透光性突破",
+      "desc": "Nothing Phone 3正式进军旗舰市场，透明背板设计进化为多层结构，提升透光性与耐摔性。取消灯条方案，改为居中圆形三摄+小圆形副屏。Type-C接口达8000次插拔寿命，音量键行程1.1mm精密调校。透明背板让内部PCB电路板一览无余，去logo后仍高度可识别。售价近6000元。",
+      "time": "2025-07-16 09:00",
+      "score": 86,
+      "visBreakdown": {
+        "recognition": 23,
+        "paradigmShift": 20,
+        "cmfInnovation": 17,
+        "transferability": 14,
+        "diffusionPotential": 7
+      },
+      "source": "media",
+      "sourceName": "腾讯新闻/多源",
+      "url": "https://news.qq.com/rain/a/20250716A05TV100",
+      "tags": [
+        "透明设计",
+        "多层结构",
+        "设计语言系统",
+        "去logo识别"
+      ],
+      "image": "",
+      "reason": "Nothing的透明设计已从'噱头'进化为'设计语言系统'——多层结构解决透光性与耐摔性的矛盾，Essential Key物理按键引入AI入口显性化。透明设计正在从手机向耳机、音箱、手表等多品类扩散，可迁移性极高。",
+      "duplicateOf": null,
+      "constraintChange": "透明材料多层结构工艺成熟，解决'透光vs耐摔'矛盾；透明设计从差异化噱头进化为可迁移的设计语言系统"
+    },
+    {
+      "id": "huawei-mate-xt2-trifold-20260519",
+      "brand": "华为",
+      "category": "phone",
+      "title": "华为 Mate XT 2 第二代三折叠 — 从炫酷尝鲜到生产力工具的形态确立",
+      "desc": "华为第二代三折叠旗舰Mate XT 2定档2026年10月与Mate 90系列同台发布。铰链黑科技升级，续航大幅改善，补齐初代短板。初代Mate XT非凡大师已在MWC 2025引发全球关注，海外网红实测海水浸泡毫发无伤。第三代已锁定2026年9月发布节点，彻底转向高效生产力定位。",
+      "time": "2026-10-01 00:00",
+      "score": 85,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 24,
+        "cmfInnovation": 14,
+        "transferability": 12,
+        "diffusionPotential": 8
+      },
+      "source": "media",
+      "sourceName": "供应链综合消息",
+      "url": "",
+      "tags": [
+        "三折叠",
+        "铰链升级",
+        "形态确立",
+        "生产力"
+      ],
+      "image": "",
+      "reason": "三折叠从华为一代的'炫酷尝鲜'到二代的'生产力工具'，标志着这种形态正在从实验性产品走向范式确立。铰链技术的持续迭代正在解除折叠屏的工程约束，三星也跟进三折叠专利。",
+      "duplicateOf": null,
+      "constraintChange": "三折叠铰链良率和耐用性约束持续解除，形态从'炫酷尝鲜'走向'生产力工具'的范式确立阶段"
+    },
+    {
+      "id": "samsung-z-trifold2-sppen-hinge-20260519",
+      "brand": "三星",
+      "category": "phone",
+      "title": "三星 Galaxy Z TriFold2 — 铰链内置S Pen，功能集成于结构创新",
+      "desc": "三星三折叠专利曝光：Galaxy Z TriFold2创新性地将S Pen手写笔收纳于铰链内部，弥补初代缺乏手写笔支持的问题。专利图揭示减少携带负担的设计方案。铰链从纯结构部件进化为功能集成载体。",
+      "time": "2026-05-10 00:00",
+      "score": 78,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 20,
+        "cmfInnovation": 13,
+        "transferability": 14,
+        "diffusionPotential": 7
+      },
+      "source": "media",
+      "sourceName": "专利/行业分析",
+      "url": "https://www.sohu.com/a/1021560790_122066678",
+      "tags": [
+        "三折叠",
+        "铰链集成",
+        "S Pen",
+        "结构创新",
+        "专利"
+      ],
+      "image": "",
+      "reason": "铰链从'纯结构部件'进化为'功能集成载体'（内置S Pen），这是折叠屏结构设计约束的重要变化。如果量产成功，铰链将不再只是折叠机构，而成为产品功能的一部分，改变折叠屏的工业设计语言。",
+      "duplicateOf": null,
+      "constraintChange": "铰链从纯结构部件进化为功能集成载体，折叠屏的结构设计约束从'如何折叠'扩展到'折叠时能集成什么功能'"
+    },
+    {
+      "id": "sony-1000x-collexion-20260519",
+      "brand": "索尼",
+      "category": "audio",
+      "title": "索尼 1000X The ColleXion Edition — 10周年纪念版头戴耳机",
+      "desc": "1000X系列十周年纪念旗舰款，疑似采用金属框架头梁取代树脂主体，转轴为同色金属质感材质。麦克风开孔改为长条形贯穿式设计，耳罩实体按键布局更突出便于盲操。提供黑色与白色双色，收纳盒改为软质束口包设计。美国售价649美元，定位高于WH-1000XM6。",
+      "time": "2026-05-19 09:00",
+      "score": 85,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 18,
+        "cmfInnovation": 17,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "media",
+      "sourceName": "CNMO/IT之家",
+      "url": "https://www.ithome.com/0/952/060.htm",
+      "tags": [
+        "10周年纪念",
+        "金属框架头梁",
+        "高端降噪耳机"
+      ],
+      "image": "https://aka.doubaocdn.com/s/bmUg1wRrT2",
+      "reason": "1000X系列十年一遇的纪念款，金属框架头梁+贯穿式麦克风设计，索尼降噪耳机工业设计的一次重要升级。",
+      "duplicateOf": null,
+      "constraintChange": "金属框架从奢侈品腕表向消费音频扩散"
+    },
+    {
+      "id": "shokz-openswim-pro2-20260515",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音 OpenSwim Pro 2 — 50米级防水骨传导耳机",
+      "desc": "Shokz Day旗舰新品，50米级深度防水（5ATM/IP68/IP69），内置64GB内存支持QQ音乐无线导入离线播放。首次引入游泳数据智能监测与语音播报，搭载6nm芯片与九轴传感器。双色交锋设计：琉璃海与鲸鱼灰，金属流动光泽。自研PremiumPitch 3.0新一代骨传导技术。",
+      "time": "2026-05-15 10:00",
+      "score": 82,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 16,
+        "cmfInnovation": 18,
+        "transferability": 14,
+        "diffusionPotential": 11
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenSwimPro2",
+      "tags": [
+        "50米防水",
+        "骨传导",
+        "双色交锋设计",
+        "QQ音乐无线导入"
+      ],
+      "image": "https://aka.doubaocdn.com/s/29eD1wRrTC",
+      "reason": "双色交锋的金属流动光泽设计，将运动耳机从功能性向时尚配饰推进。50米级防水树立行业新标杆。",
+      "duplicateOf": null,
+      "constraintChange": "深度防水技术下放，运动耳机向潜水场景扩展"
+    },
+    {
+      "id": "shokz-opendots-air-20260515",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音 OpenDots Air — 流星弧耳夹耳机",
+      "desc": "Shokz Day新品，采用自研\"流星弧\"结构，柔软硅胶一体成型，内层0.28mm超薄钛片兼顾贴合度与支撑性。搭载BassSphere低频聚合技术与OpenBass 2.0+动态调音算法，新增\"听书模式\"增强人声频段。两款配色：破晓紫、午夜黑。",
+      "time": "2026-05-15 10:00",
+      "score": 78,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 15,
+        "cmfInnovation": 17,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenDotsAir",
+      "tags": [
+        "流星弧结构",
+        "耳夹耳机",
+        "超薄钛片",
+        "破晓紫"
+      ],
+      "image": "https://aka.doubaocdn.com/s/grJR1wRrSw",
+      "reason": "\"流星弧\"结构命名与造型设计，将耳夹耳机的佩戴舒适度与视觉辨识度同时提升。",
+      "duplicateOf": null,
+      "constraintChange": "钛合金超薄加工工艺成熟，耳夹形态向极致轻薄演进"
+    },
+    {
+      "id": "dji-osmo-pocket-4p-20260514",
+      "brand": "大疆",
+      "category": "camera",
+      "title": "大疆 Osmo Pocket 4P — 双摄旗舰口袋云台相机",
+      "desc": "戛纳电影节全球首发，口袋系列首款双摄旗舰。搭载1英寸主摄+等效70mm 3倍光学长焦双镜头，打破八年单镜头传统。支持6K/60fps、4K/120fps视频拍摄，长焦支持4K/240fps慢动作。17级动态范围、10-bit D-Log2专业色彩曲线。2000mAh电池，2.5英寸1000尼特高亮屏。智能跟随7.0。",
+      "time": "2026-05-14 23:00",
+      "score": 88,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 22,
+        "cmfInnovation": 16,
+        "transferability": 13,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "大疆官方（戛纳首发）",
+      "url": "https://www.dji.com/cn/mobile/media-center/announcements/dji-debuts-osmo-pocket-4p-cannes-cn",
+      "tags": [
+        "双摄云台",
+        "1英寸大底",
+        "戛纳电影节首发",
+        "6K视频"
+      ],
+      "image": "https://aka.doubaocdn.com/s/IO0x1wRrSz",
+      "reason": "口袋云台相机从单摄到双摄的范式跃迁，在戛纳电影节首发彰显影像专业定位。双摄设计将成为口袋相机新标配。",
+      "duplicateOf": null,
+      "constraintChange": "多摄模组小型化突破，专业影像设备口袋化"
+    },
+    {
+      "id": "cuktech-lpb200nc-20260514",
+      "brand": "酷态科",
+      "category": "accessory",
+      "title": "酷态科 LPB200NC — 55W双自带线充电宝",
+      "desc": "20000mAh容量，最高55W输出功率。双自带线设计（两根Type-C线），四口输出（Type-C x1 + 自带线Type-C x2 + USB-A x1）。支持45W自充。2026年5月14日通过3C认证，即将正式发布。",
+      "time": "2026-05-14 10:00",
+      "score": 65,
+      "visBreakdown": {
+        "recognition": 12,
+        "paradigmShift": 12,
+        "cmfInnovation": 13,
+        "transferability": 14,
+        "diffusionPotential": 9
+      },
+      "source": "media",
+      "sourceName": "IT之家",
+      "url": "https://www.ithome.com/0/951/339.htm",
+      "tags": [
+        "双自带线",
+        "55W快充",
+        "20000mAh",
+        "3C认证"
+      ],
+      "image": "",
+      "reason": "双自带线设计解决用户\"忘带线\"痛点，充电宝向一体化集成方向演进。",
+      "duplicateOf": null,
+      "constraintChange": "内置线材集成度提升，充电配件一体化趋势"
+    },
+    {
+      "id": "anker-prime-trifold-20260513",
+      "brand": "安克",
+      "category": "accessory",
+      "title": "安克 Prime 三折叠风冷多合一无线充电器",
+      "desc": "三折叠结构设计，展开同时为手机/Apple Watch/AirPods充电，折叠后仅约230g。手机充电模块支持0-60度无极调节倾斜角度，适配iOS StandBy模式。Apple Watch充电器采用隐藏式弹出设计。内置AirCool主动散热系统（微型风扇+散热孔），运行噪音仅19dB。通过Qi2.2磁吸技术认证，总输出35W。定价799元。",
+      "time": "2026-05-13 10:00",
+      "score": 86,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 20,
+        "cmfInnovation": 16,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "media",
+      "sourceName": "IT之家/充电头网",
+      "url": "https://www.ithome.com/0/949/582.htm",
+      "tags": [
+        "三折叠结构",
+        "风冷散热",
+        "Qi2.2磁吸",
+        "多合一充电"
+      ],
+      "image": "",
+      "reason": "三折叠结构+隐藏式弹出Watch充电器+风冷散热，无线充电器从平面配件向精密机械结构演进。折叠机构通过10000次测试。",
+      "duplicateOf": null,
+      "constraintChange": "精密折叠机构成本下降，从手机向充电配件扩散"
+    },
+    {
+      "id": "insta360-luna-ultra-20260509",
+      "brand": "影石",
+      "category": "camera",
+      "title": "影石 Luna Ultra — 模块化双摄口袋云台相机",
+      "desc": "影石首款旗舰级口袋云台相机。核心设计创新：模块化设计，支持可拆卸云台与可分离屏幕。搭载1英寸大底传感器+6倍光学变焦双摄方案。由影石与徕卡(Leica)联合色彩调校。国内定价5299元，直接对标大疆Osmo Pocket 4P。",
+      "time": "2026-05-09 10:00",
+      "score": 84,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 21,
+        "cmfInnovation": 15,
+        "transferability": 14,
+        "diffusionPotential": 9
+      },
+      "source": "media",
+      "sourceName": "IT之家",
+      "url": "https://www.ithome.com/0/948/021.htm",
+      "tags": [
+        "模块化设计",
+        "可拆卸云台",
+        "徕卡联调",
+        "1英寸大底"
+      ],
+      "image": "",
+      "reason": "模块化设计（可拆卸云台+可分离屏幕）开创口袋相机新形态，与徕卡联合调校提升色彩专业度。",
+      "duplicateOf": null,
+      "constraintChange": "模块化磁吸连接技术成熟，消费电子向乐高式组合演进"
+    },
+    {
+      "id": "shokz-opendots2-20260508",
+      "brand": "韶音",
+      "category": "audio",
+      "title": "韶音 OpenDots 2 — 金缮工艺耳夹耳机",
+      "desc": "延续动钛弧与不等距硅胶结构设计，搭载BassSphere 2.0低频聚合技术与杜比音效，失真优化70%。新增骨导麦克风支持AI通话降噪。三款配色：白金缮（灵感源自金缮工艺，经七涂七烤锻光处理，呈现细腻珠光质感）、银雪松、黑芒星。定价1298元。特邀国际设计大师Matteo Menotto（曾服务于宝格丽）打造艺术限定礼盒。",
+      "time": "2026-05-08 10:00",
+      "score": 83,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 16,
+        "cmfInnovation": 19,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "韶音官方",
+      "url": "https://www.shokz.com.cn/OpenDots2",
+      "tags": [
+        "金缮工艺",
+        "七涂七烤",
+        "耳夹耳机",
+        "Matteo Menotto联名"
+      ],
+      "image": "https://aka.doubaocdn.com/s/7OAM1wRrSw",
+      "reason": "将东方金缮修缮美学融入耳夹耳机CMF设计，七涂七烤缎光工艺呈现珠宝级质感。前宝格丽设计师联名提升品牌调性。",
+      "duplicateOf": null,
+      "constraintChange": "奢侈品级表面处理工艺向消费电子下放"
+    },
+    {
+      "id": "huawei-matepad-pro-max-20260507",
+      "brand": "华为",
+      "category": "phone",
+      "title": "华为 MatePad Pro Max — 4.7mm超薄旗舰平板",
+      "desc": "华为曼谷发布会旗舰产品。仅4.7mm厚、499g重，搭载13.2英寸柔性OLED PaperMatte显示屏，94%屏占比，3.55mm超窄边框。采用华为云鹰架构实现超薄全金属机身，通过TÜV莱茵超薄抗弯认证。背板采用流光质感处理，光影随角度变换。Blue与Space Gray双色。",
+      "time": "2026-05-07 14:00",
+      "score": 90,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 24,
+        "cmfInnovation": 17,
+        "transferability": 12,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "华为官方",
+      "url": "https://consumer.huawei.com/en/tablets/matepad-pro-max/",
+      "tags": [
+        "4.7mm超薄",
+        "柔性OLED",
+        "流光质感",
+        "94%屏占比"
+      ],
+      "image": "https://aka.doubaocdn.com/s/IO0x1wRrSz",
+      "reason": "4.7mm厚度+499g重量刷新平板轻薄记录，流光质感背板实现光影随角度变换。超薄全金属机身通过抗弯认证，工业设计标杆。",
+      "duplicateOf": null,
+      "constraintChange": "柔性OLED+超薄金属机身工艺成熟，平板向纸态轻薄演进"
+    },
+    {
+      "id": "huawei-watch-ultimate-design-spring-20260507",
+      "brand": "华为",
+      "category": "wearable",
+      "title": "华为 WATCH ULTIMATE DESIGN Spring Edition — 非凡大师春季版",
+      "desc": "由国际珠宝设计师Francesca Amfitheatrof操刀设计。灵感取自春天万物复苏，以斐波那契黄金比例为设计语言。60面切割蓝宝石水晶表镜，表冠镶嵌天然钻石并雕刻花瓣曲线。表带采用藤蔓 motif 设计，高抛光镜面镶嵌99颗天然钻石。四款表盘：Scents of Spring、Universal Law、Monochrome、Encounters in Bloom。",
+      "time": "2026-05-07 14:00",
+      "score": 93,
+      "visBreakdown": {
+        "recognition": 23,
+        "paradigmShift": 22,
+        "cmfInnovation": 20,
+        "transferability": 11,
+        "diffusionPotential": 12
+      },
+      "source": "official",
+      "sourceName": "华为官方",
+      "url": "https://consumer.huawei.com/en/wearables/watch-ultimate-design-spring-edition/",
+      "tags": [
+        "99颗钻石",
+        "蓝宝石水晶",
+        "斐波那契比例",
+        "Francesca Amfitheatrof"
+      ],
+      "image": "https://aka.doubaocdn.com/s/bmUg1wRrT2",
+      "reason": "国际珠宝设计师操刀+99颗天然钻石镶嵌+斐波那契黄金比例，智能手表向高级珠宝领域正式进军。藤蔓motif表带设计将自然几何融入科技产品。",
+      "duplicateOf": null,
+      "constraintChange": "珠宝级钻石镶嵌工艺与智能穿戴融合，科技奢侈品品类确立"
+    },
+    {
+      "id": "huawei-nova15-max-20260507",
+      "brand": "华为",
+      "category": "phone",
+      "title": "华为 nova 15 Max — 8500mAh巨鲸电池大屏手机",
+      "desc": "华为曼谷发布会中端新品。6.84英寸OLED大屏直板设计，定位海外中端大屏续航机型。三款配色：浅绿、浅金、深色系。主打8500mAh硅碳负极巨鲸电池，机身设计偏实用取向。",
+      "time": "2026-05-07 14:00",
+      "score": 62,
+      "visBreakdown": {
+        "recognition": 12,
+        "paradigmShift": 10,
+        "cmfInnovation": 14,
+        "transferability": 13,
+        "diffusionPotential": 8
+      },
+      "source": "official",
+      "sourceName": "华为官方",
+      "url": "https://consumer.huawei.com/en/press/events/2026/huawei-innovative-product-launch-may-07/",
+      "tags": [
+        "8500mAh巨鲸电池",
+        "大屏手机",
+        "硅碳负极"
+      ],
+      "image": "https://aka.doubaocdn.com/s/BK051wRrSd",
+      "reason": "8500mAh硅碳负极电池技术下放到中端机型，预示大容量电池将成为手机标配。",
+      "duplicateOf": null,
+      "constraintChange": "硅碳负极电池能量密度突破，手机续航焦虑缓解"
+    },
+    {
+      "id": "oppo-find-x9-ultra-20260421",
+      "brand": "OPPO",
+      "category": "phone",
+      "title": "OPPO Find X9 Ultra — 哈苏X2D灵感相机旗舰",
+      "desc": "设计灵感源自哈苏X2D相机，采用环保素皮(vegan leather)后盖，OPPO与Hasselblad双logo横向排列。镜头模组引入Master Lens Design，内部六边形细节模拟专业相机光圈叶片。两款配色：Tundra Umber(冰川棕，北欧极简风)和Canyon Orange(峡谷橙，航空级纤维材质)。IP66/IP68/IP69三防认证。搭载50MP 10x光学长焦+双200MP传感器。",
+      "time": "2026-04-21 14:00",
+      "score": 89,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 20,
+        "cmfInnovation": 18,
+        "transferability": 14,
+        "diffusionPotential": 10
+      },
+      "source": "official",
+      "sourceName": "OPPO官方",
+      "url": "https://www.oppo.com/sg/newsroom/press/oppo-find-x9-ultra-launches-globally-meet-your-next-camera",
+      "tags": [
+        "哈苏联名",
+        "Master Lens Design",
+        "环保素皮",
+        "航空级纤维"
+      ],
+      "image": "https://aka.doubaocdn.com/s/RemM1wRrSd",
+      "reason": "哈苏X2D相机设计语言完整移植到手机，Master Lens Design六边形光圈叶片细节，手机摄影向专业相机美学靠拢。",
+      "duplicateOf": null,
+      "constraintChange": "专业相机设计语言向手机完整迁移"
+    },
+    {
+      "id": "gopro-mission1-20260414",
+      "brand": "GoPro",
+      "category": "camera",
+      "title": "GoPro Mission 1 — 可换镜头运动相机",
+      "desc": "GoPro史上最大产品线变革，彻底告别沿用20年的Hero命名体系。首次推出可换镜头运动相机，三款机型：Mission 1（599美元）、Mission 1 Pro（699美元）、Mission 1 Pro ILS（支持M4/3卡口可换镜头，699美元）。全系搭载5000万像素1英寸传感器、GP3处理器，支持8K/60fps视频、960fps慢动作、10-bit色深、14档动态范围。",
+      "time": "2026-04-14 09:00",
+      "score": 87,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 24,
+        "cmfInnovation": 15,
+        "transferability": 13,
+        "diffusionPotential": 8
+      },
+      "source": "official",
+      "sourceName": "GoPro官方",
+      "url": "https://gopro.com/zh/cn/shop/cameras/buy/mission-1-pro/CHDHW-011-master.html",
+      "tags": [
+        "可换镜头",
+        "1英寸传感器",
+        "8K/60fps",
+        "Mission系列"
+      ],
+      "image": "https://aka.doubaocdn.com/s/BmRo1wRrTJ",
+      "reason": "GoPro告别Hero命名、首次支持可换镜头，运动相机从封闭系统向开放生态转型。M4/3卡口版本直接打通专业镜头生态。",
+      "duplicateOf": null,
+      "constraintChange": "可换镜头卡口微型化，运动相机向专业影像设备演进"
+    },
+    {
+      "id": "moto-razr-2026-20260429",
+      "brand": "联想moto",
+      "category": "phone",
+      "title": "moto razr 2026系列 — 潘通联名折叠屏",
+      "desc": "三款机型齐发（razr/razr Plus/razr Ultra）。与潘通(Pantone)深度联名配色：赤铁矿灰(织物触感纹理)、运动绿(碳纤维纹理)、亮白、冰紫(绗缝皮革)。Ultra版本木纹后盖回归，新增东方蓝Alcantara翻毛皮材质。全系搭载5000mAh硅碳电池，美国市场首个硅碳电池折叠屏品牌。",
+      "time": "2026-04-29 09:00",
+      "score": 83,
+      "visBreakdown": {
+        "recognition": 18,
+        "paradigmShift": 16,
+        "cmfInnovation": 19,
+        "transferability": 15,
+        "diffusionPotential": 10
+      },
+      "source": "media",
+      "sourceName": "IT之家",
+      "url": "https://www.motorola.com/us/smartphones-motorola-razr-2026-collection/p",
+      "tags": [
+        "潘通联名",
+        "Alcantara翻毛皮",
+        "木纹后盖",
+        "硅碳电池"
+      ],
+      "image": "",
+      "reason": "潘通联名配色体系+Alcantara翻毛皮+木纹后盖，折叠屏手机CMF材质多元化探索的标杆。",
+      "duplicateOf": null,
+      "constraintChange": "Alcantara等高端材质从汽车内饰向消费电子扩散"
+    },
+    {
+      "id": "ninebot-qz3-20260429",
+      "brand": "九号",
+      "category": "mobility",
+      "title": "九号 Qz3 — 百变橱窗奶茶系电动车",
+      "desc": "2026年4月29日发布，首发价3799元起。\"奶茶系\"配色主打温柔时尚色调。车头设计\"百变橱窗\"，允许用户自行装饰随车摆件（个性化DIY设计）。搭载RideyFun智驾系统，4.3英寸彩色仪表屏。标配HHC坡道驻车/TCS防滑/一键倒车。同场发布九号x泡泡玛特联名款。",
+      "time": "2026-04-29 10:00",
+      "score": 76,
+      "visBreakdown": {
+        "recognition": 16,
+        "paradigmShift": 15,
+        "cmfInnovation": 17,
+        "transferability": 14,
+        "diffusionPotential": 9
+      },
+      "source": "media",
+      "sourceName": "IT之家",
+      "url": "https://www.ninebot.cn/products/Qz3",
+      "tags": [
+        "百变橱窗",
+        "奶茶系配色",
+        "泡泡玛特联名",
+        "个性化DIY"
+      ],
+      "image": "",
+      "reason": "\"百变橱窗\"设计将电动车仪表台变为个性化展示空间，奶茶系配色+泡泡玛特联名瞄准年轻女性市场。",
+      "duplicateOf": null,
+      "constraintChange": "个性化定制理念从手机壳向出行工具扩展"
+    },
+    {
+      "id": "huawei-pura90-20260420",
+      "brand": "华为",
+      "category": "phone",
+      "title": "华为 Pura 90系列 — 双色渐变金属中框直屏旗舰",
+      "desc": "2026年4月20日广州发布。全系回归纯平直屏设计，告别曲面屏。Pro Max业界首发双色渐变金属中框；主打配色\"橘子海\"为橙蓝双色渐变，模拟日落海面光影；Pro款\"橘子汽水\"采用渐变AG玻璃工艺，\"无断点\"一体化视觉。标准版铝合金中框+铝硅玻璃后盖。",
+      "time": "2026-04-20 14:00",
+      "score": 91,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 22,
+        "cmfInnovation": 20,
+        "transferability": 13,
+        "diffusionPotential": 9
+      },
+      "source": "official",
+      "sourceName": "华为官方",
+      "url": "https://consumer.huawei.com/cn/phones/pura-90/",
+      "tags": [
+        "双色渐变中框",
+        "橘子海配色",
+        "纯平直屏",
+        "AG玻璃工艺"
+      ],
+      "image": "",
+      "reason": "双色渐变金属中框是手机CMF的重大突破——金属中框不再是单一色调，\"橘子海\"配色将自然光影凝固在工业产品上。直屏回归引领新趋势。",
+      "duplicateOf": null,
+      "constraintChange": "金属中框双色渐变工艺突破，手机CMF从平面走向立体渐变"
+    },
+    {
+      "id": "xiaomi-su7-ultra-20250519",
+      "brand": "小米汽车",
+      "category": "car",
+      "title": "小米 SU7 Ultra — 24K金碳纤维车标",
+      "desc": "小米SU7高性能版本，采用更具运动风格的车身套件。前包围U形风刀设计，标配24K金碳纤维车标。车尾碳纤维固定式大扰流板，运动座椅。",
+      "time": "2025-05-19 10:00",
+      "score": 96,
+      "visBreakdown": {
+        "recognition": 22,
+        "paradigmShift": 25,
+        "cmfInnovation": 18,
+        "transferability": 12,
+        "diffusionPotential": 9
+      },
+      "source": "official",
+      "sourceName": "小米官方",
+      "url": "https://www.mi.com/auto",
+      "tags": [
+        "智能电动车",
+        "24K金车标",
+        "碳纤维套件"
+      ],
+      "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80",
+      "reason": "24K金碳纤维车标+全碳纤维空气动力学套件，小米SU7 Ultra把国产电动车的工业设计推向了超跑级别。碳纤维从汽车向消费电子扩散的信号。",
+      "duplicateOf": null,
+      "constraintChange": "碳纤维成本下降，从高端汽车向消费电子扩散"
+    },
+    {
+      "id": "huawei-matebook-pro-20250519",
+      "brand": "华为",
+      "category": "phone",
+      "title": "华为 MateBook Pro — 业界首款鸿蒙笔记本电脑",
+      "desc": "首款搭载 HarmonyOS 5 的笔记本电脑，采用 OLED 护眼云晰柔光屏，整机重量仅970克，厚度13.5mm。无界微边框设计，屏占比高达92%。",
+      "time": "2025-05-19 14:00",
+      "score": 95,
+      "visBreakdown": {
+        "recognition": 20,
+        "paradigmShift": 26,
+        "cmfInnovation": 17,
+        "transferability": 13,
+        "diffusionPotential": 9
+      },
+      "source": "official",
+      "sourceName": "华为官方",
+      "url": "https://consumer.huawei.com/cn/laptops/matebook-pro/",
+      "tags": [
+        "工业设计",
+        "鸿蒙OS",
+        "970g超轻"
+      ],
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+      "reason": "970g超轻机身+92%屏占比的无界微边框设计，华为在笔记本工业设计上直接对标MacBook Air。",
+      "duplicateOf": null,
+      "constraintChange": "超轻材料商用化，笔记本形态趋薄"
+    },
+    {
+      "id": "nothing-phone-20250518",
+      "brand": "Nothing",
+      "category": "phone",
+      "title": "Nothing Phone (3) — 透明设计语言系统",
+      "desc": "第三代透明设计，Glyph灯带系统升级。透明背板结构可视化，去logo后仍可识别。CMF与功能完美融合。",
+      "time": "2025-05-18 09:00",
+      "score": 92,
+      "visBreakdown": {
+        "recognition": 24,
+        "paradigmShift": 22,
+        "cmfInnovation": 19,
+        "transferability": 14,
+        "diffusionPotential": 8
+      },
+      "source": "official",
+      "sourceName": "Nothing官方",
+      "url": "https://nothing.tech/blog",
+      "tags": [
+        "透明设计",
+        "视觉语言系统",
+        "Glyph灯带"
+      ],
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+      "reason": "透明结构设计语言，去logo可识别。推动消费电子透明化趋势，高可迁移性设计语言。",
+      "duplicateOf": null,
+      "constraintChange": "透明材料工艺成熟，从手机向多品类扩散"
+    }
+  ]
+}

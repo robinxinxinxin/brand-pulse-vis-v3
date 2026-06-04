@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "huawei-pura80-ultra-20250602",
+    "brand": "华为",
+    "category": "phone",
+    "title": "华为 Pura 80 Ultra — 一镜双目长焦，143个精密零部件",
+    "summary": "业界首创\"一镜双目\"双焦段切换式长焦结构，将3.7x中长焦与9.4x超长焦合二为一，长焦传感器尺寸达1/1.28英寸。鎏光金/黑配色配太阳纹饰，XMAGE金标+金环设计。",
+    "constraintChange": "一镜双目双焦段长焦结构，143个精密零部件，金标金环CMF设计语言",
+    "time": "2025-06-11 14:30",
+    "score": 78.5,
+    "confidence": 90,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 22,
+      "paradigmShift": 24,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 2.2,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.96
+    },
+    "visTotal": 7.28,
+    "facts": [
+      "发布时间：2025年6月11日",
+      "业界首创一镜双目双焦段切换式长焦结构",
+      "长焦镜头含143个精密零部件",
+      "长焦传感器尺寸达1/1.28英寸，业界最大",
+      "鎏光金、鎏光黑配色，太阳纹饰",
+      "XMAGE金标，三颗镜头配金环",
+      "聚光宝盒一英寸超高动态主摄，16EV动态范围",
+      "搭载HarmonyOS 5.1系统"
+    ],
+    "analysis": {
+      "whyItMatters": "一镜双目结构代表手机长焦光学设计的范式突破，143个零部件展现精密制造能力，金标金环CMF设计语言树立超高端视觉识别",
+      "transferability": "双焦段切换结构可迁移到其他影像设备，金标设计语言可拓展到全产品线",
+      "risk": "9999元起售价定位超高端，大众市场普及有限"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/phones/pura80-ultra/",
+      "capturedAt": "2025-06-11T14:30:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "IT之家报道",
+        "url": "https://www.ithome.com/0/860/103.htm",
+        "supports": [
+          "product_exists",
+          "design",
+          "specs",
+          "cmf_process"
+        ]
+      }
+    ],
+    "tags": [
+      "Pura 80 Ultra",
+      "一镜双目",
+      "143零部件",
+      "金标金环",
+      "太阳纹饰"
+    ],
+    "image": "https://aka.doubaocdn.com/s/ykMV1wWx2J",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://consumer.huawei.com/cn/phones/pura80-ultra/"
+  },
+  {
+    "id": "huawei-watch5-20250602",
+    "brand": "华为",
+    "category": "wearable",
+    "title": "华为 WATCH 5 — X-TAP智感窗，首款鸿蒙AI智能手表",
+    "summary": "首款鸿蒙AI智能手表，搭载X-TAP智感窗采用创新微米级架构，20+器件堆叠和50+精密加工工序。钛合金、904L不锈钢、316L不锈钢多材质版本，首发星闪车钥匙功能。",
+    "constraintChange": "X-TAP智感窗微米级架构，20+器件堆叠，多材质表身（钛合金/904L/316L不锈钢）",
+    "time": "2025-06-11 14:30",
+    "score": 72.3,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 20,
+      "paradigmShift": 20,
+      "cmfInnovation": 20,
+      "transferability": 14,
+      "diffusionPotential": 12
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.44,
+      "recognition": 2.0,
+      "transferability": 1.12,
+      "cmfInnovation": 1.2,
+      "paradigmShift": 0.8
+    },
+    "visTotal": 6.56,
+    "facts": [
+      "发布时间：2025年6月11日",
+      "首款鸿蒙AI智能手表",
+      "X-TAP智感窗创新微米级架构",
+      "20+器件堆叠，50+精密加工工序",
+      "钛合金、904L不锈钢、316L不锈钢多材质",
+      "球面蓝宝石玻璃",
+      "首发星闪车钥匙功能",
+      "高硅叠片异形电池，能量密度提升37%"
+    ],
+    "analysis": {
+      "whyItMatters": "X-TAP智感窗代表可穿戴设备健康检测交互的范式创新，多材质组合（钛合金/904L/316L）展现高端CMF设计",
+      "transferability": "X-TAP技术可迁移到其他可穿戴设备，星闪车钥匙可拓展到全生态",
+      "risk": "2699元起售价定位高端"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/wearables/watch-5/",
+      "capturedAt": "2025-06-11T14:30:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "IT之家报道",
+        "url": "https://www.ithome.com/0/860/103.htm",
+        "supports": [
+          "product_exists",
+          "materials",
+          "design",
+          "features"
+        ]
+      }
+    ],
+    "tags": [
+      "WATCH 5",
+      "X-TAP智感窗",
+      "鸿蒙AI",
+      "钛合金",
+      "904L不锈钢",
+      "星闪车钥匙"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://consumer.huawei.com/cn/wearables/watch-5/"
+  },
+  {
+    "id": "samsung-fold7-20250602",
+    "brand": "三星",
+    "category": "phone",
+    "title": "三星 Galaxy Z Fold7 — 钛金属支撑板，超薄精工装甲铰链",
+    "summary": "首次采用钛金属支撑板替代传统不锈钢，在提升机身强度同时大幅减轻重量。超薄精工装甲铰链将中间支撑件独立设计，有效缩短折叠空间。康宁大猩猩玻璃陶瓷2外屏盖板。",
+    "constraintChange": "钛金属支撑板首次替代不锈钢，超薄精工装甲铰链，玻璃陶瓷2材质",
+    "time": "2025-06-01 10:00",
+    "score": 75.8,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 22,
+      "paradigmShift": 22,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 2.2,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.88
+    },
+    "visTotal": 7.2,
+    "facts": [
+      "发布时间：2025年6月",
+      "首次采用钛金属支撑板替代不锈钢",
+      "超薄精工装甲铰链，中间支撑件独立设计",
+      "折叠厚度仅8.9mm，重量215g",
+      "康宁大猩猩玻璃陶瓷2外屏盖板",
+      "2亿像素广角摄像头",
+      "暗影蓝、星夜银、秘影黑、青霜绿配色"
+    ],
+    "analysis": {
+      "whyItMatters": "钛金属支撑板在折叠屏手机上的应用代表材料工艺突破，8.9mm折叠厚度树立新标杆",
+      "transferability": "钛金属工艺和超薄铰链技术可迁移到平板、笔记本等折叠设备",
+      "risk": "13999元起售价定位高端"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "三星官方",
+      "url": "https://www.samsung.com/cn/smartphones/galaxy-z-fold7/",
+      "capturedAt": "2025-06-01T10:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "媒体报道",
+        "url": "http://m.toutiao.com/group/7525259700146061865/",
+        "supports": [
+          "product_exists",
+          "materials",
+          "design",
+          "specs"
+        ]
+      }
+    ],
+    "tags": [
+      "Galaxy Z Fold7",
+      "钛金属支撑板",
+      "超薄精工装甲铰链",
+      "玻璃陶瓷2",
+      "8.9mm超薄"
+    ],
+    "image": "https://aka.doubaocdn.com/s/BCv31wWx1U",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://www.samsung.com/cn/smartphones/galaxy-z-fold7/"
+  },
+  {
+    "id": "garmin-tactix8-cerakote-20250602",
+    "brand": "佳明Garmin",
+    "category": "wearable",
+    "title": "Garmin tactix 8 AMOLED Cerakote — 陶瓷涂层战术腕表",
+    "summary": "表圈及后壳镀有Cerakote陶瓷涂层，经喷涂和烘烤处理形成坚固陶瓷外层。钛合金表圈搭配蓝宝石玻璃镜面，40米潜水等级。Cerakote涂层提供更强耐用性和独特外观质感。",
+    "constraintChange": "Cerakote陶瓷涂层在智能手表上的应用，钛合金+陶瓷涂层复合材质",
+    "time": "2025-06-01 10:00",
+    "score": 70.5,
+    "confidence": 85,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 18,
+      "paradigmShift": 18,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 12
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.44,
+      "recognition": 1.8,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.72
+    },
+    "visTotal": 6.4,
+    "facts": [
+      "发布时间：2025年",
+      "Cerakote陶瓷涂层，喷涂烘烤工艺",
+      "钛合金表圈，蓝宝石玻璃镜面",
+      "40米潜水等级",
+      "AMOLED炫彩显示屏",
+      "智能手表模式续航29天",
+      "风暴灰、丛林绿配色",
+      "售价11980元"
+    ],
+    "analysis": {
+      "whyItMatters": "Cerakote陶瓷涂层在智能手表上的应用代表高端CMF工艺突破，军用级耐用性下放消费级产品",
+      "transferability": "Cerakote涂层工艺可迁移到其他户外装备、运动器材",
+      "risk": "11980元高价定位专业户外人群"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "Garmin官方",
+      "url": "https://www.garmin.com.cn/products/wearables/tactix-8-cerakote-gray/",
+      "capturedAt": "2025-06-01T10:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "搜狐报道",
+        "url": "https://www.sohu.com/a/978225855_122413768",
+        "supports": [
+          "product_exists",
+          "materials",
+          "cmf_process"
+        ]
+      }
+    ],
+    "tags": [
+      "tactix 8",
+      "Cerakote",
+      "陶瓷涂层",
+      "钛合金",
+      "战术腕表"
+    ],
+    "image": "https://aka.doubaocdn.com/s/ZXgE1wWx1V",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://www.garmin.com.cn/products/wearables/tactix-8-cerakote-gray/"
+  },
+  {
+    "id": "anker-35w-cooled-charger-20250602",
+    "brand": "安克Anker",
+    "category": "charger",
+    "title": "安克 35W半导体风冷三合一无线充电器 — 1.62英寸彩屏",
+    "summary": "底座配备1.62英寸彩屏显示充电功率/温度信息，内置TEC风冷散热技术。安克家族式深空灰配色，可同时为iPhone、Apple Watch、AirPods充电，支持三种充电模式。",
+    "constraintChange": "无线充电器集成1.62英寸彩屏，TEC半导体风冷散热技术",
+    "time": "2025-06-01 14:16",
+    "score": 65.2,
+    "confidence": 82,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 18,
+      "paradigmShift": 18,
+      "cmfInnovation": 18,
+      "transferability": 12,
+      "diffusionPotential": 14
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.68,
+      "recognition": 1.8,
+      "transferability": 0.96,
+      "cmfInnovation": 1.08,
+      "paradigmShift": 0.72
+    },
+    "visTotal": 6.24,
+    "facts": [
+      "发布时间：2025年6月1日",
+      "1.62英寸彩屏显示充电功率/温度",
+      "TEC半导体风冷散热技术",
+      "深空灰配色",
+      "三合一设计，同时充手机/手表/耳机",
+      "尺寸169x125x138mm，重量620g",
+      "首发价1199元"
+    ],
+    "analysis": {
+      "whyItMatters": "无线充电器品类首次集成彩屏显示和TEC风冷，充电配件向智能化、可视化演进",
+      "transferability": "风冷散热+屏显设计可迁移到其他多口充电器、充电站",
+      "risk": "1199元定价较高，属于高端充电配件"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/0/958/111.htm",
+      "capturedAt": "2025-06-01T14:16:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier2_ec",
+        "name": "京东商品页",
+        "url": "https://u.jd.com/ROmwvbB",
+        "supports": [
+          "product_exists",
+          "price",
+          "specs"
+        ]
+      }
+    ],
+    "tags": [
+      "Anker",
+      "35W",
+      "风冷散热",
+      "彩屏",
+      "三合一无线充"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://www.ithome.com/0/958/111.htm"
+  },
+  {
+    "id": "insta360-flow2-20250602",
+    "brand": "影石Insta360",
+    "category": "camera",
+    "title": "影石 Flow 2 — AI手机稳定器，599元年轻人的Vlog拍档",
+    "summary": "AI深度追踪4.0技术，动态长焦追踪最高支持iPhone 15倍长焦。三轴增稳一体化设计，内置自拍杆和三脚架。首创智能多人追踪，可框选并跟拍多个主角。",
+    "constraintChange": "AI深度追踪4.0，动态长焦追踪支持15倍变焦，智能多人追踪",
+    "time": "2025-06-26 21:14",
+    "score": 62.5,
+    "confidence": 80,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 16,
+      "paradigmShift": 18,
+      "cmfInnovation": 14,
+      "transferability": 12,
+      "diffusionPotential": 16
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.92,
+      "recognition": 1.6,
+      "transferability": 0.96,
+      "cmfInnovation": 0.84,
+      "paradigmShift": 0.72
+    },
+    "visTotal": 6.04,
+    "facts": [
+      "发布时间：2025年6月26日",
+      "AI深度追踪4.0技术",
+      "动态长焦追踪，最高支持15倍长焦",
+      "智能多人追踪，框选多个主角",
+      "三轴增稳一体化设计",
+      "内置自拍杆和三脚架",
+      "10小时续航，可作移动电源",
+      "售价599元"
+    ],
+    "analysis": {
+      "whyItMatters": "599元定价将专业级AI追踪技术下放到入门级市场，15倍长焦追踪拓展手机拍摄场景",
+      "transferability": "AI追踪技术可迁移到其他稳定器、运动相机",
+      "risk": "入门级定位，材质工艺创新有限"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/0/863/966.htm",
+      "capturedAt": "2025-06-26T21:14:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier2_ec",
+        "name": "京东商品页",
+        "url": "https://u.jd.com/2O3WfBm",
+        "supports": [
+          "product_exists",
+          "price",
+          "specs"
+        ]
+      }
+    ],
+    "tags": [
+      "Flow 2",
+      "AI追踪",
+      "手机稳定器",
+      "15倍长焦",
+      "多人追踪"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://www.ithome.com/0/863/966.htm"
+  },
+  {
+    "id": "rog-harpe2-extreme-20250602",
+    "brand": "ROG",
+    "category": "gaming",
+    "title": "ROG龙鳞2 Extreme 20周年版 — 24K镀金工艺，半透明外壳",
+    "summary": "ROG 20周年限量款，黑色半透明外壳，内部金属框架采用24K镀金工艺。滚轮和侧键均为金色金属材质，底部脚贴采用康宁大猩猩玻璃材质。三段式展示包装盒，透明顶盖带金色20周年Logo。",
+    "constraintChange": "24K镀金工艺+半透明外壳，康宁玻璃脚贴，20周年典藏设计",
+    "time": "2025-06-02 15:23",
+    "score": 71.8,
+    "confidence": 85,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 20,
+      "paradigmShift": 16,
+      "cmfInnovation": 22,
+      "transferability": 14,
+      "diffusionPotential": 12
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.44,
+      "recognition": 2.0,
+      "transferability": 1.12,
+      "cmfInnovation": 1.32,
+      "paradigmShift": 0.64
+    },
+    "visTotal": 6.52,
+    "facts": [
+      "发布时间：2025年6月2日",
+      "ROG 20周年限量款",
+      "黑色半透明外壳",
+      "内部金属框架24K镀金工艺",
+      "滚轮和侧键金色金属材质",
+      "康宁大猩猩玻璃脚贴",
+      "AimPoint Pro 65K传感器，65000 DPI",
+      "SpeedNova 8K无线技术，8000Hz回报率",
+      "售价259.99美元（约1763元）"
+    ],
+    "analysis": {
+      "whyItMatters": "24K镀金工艺和半透明外壳在电竞外设上的应用代表高端CMF突破，康宁玻璃脚贴提升耐用性",
+      "transferability": "镀金工艺和半透明设计可迁移到其他高端外设产品线",
+      "risk": "限量款定位，259.99美元高价"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/0/958/765.htm",
+      "capturedAt": "2025-06-02T15:23:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier0_official",
+        "name": "ROG官方",
+        "url": "https://rog.asus.com/",
+        "supports": [
+          "product_exists",
+          "design",
+          "cmf_process"
+        ]
+      }
+    ],
+    "tags": [
+      "ROG",
+      "龙鳞2 Extreme",
+      "24K镀金",
+      "半透明外壳",
+      "20周年",
+      "康宁玻璃脚贴"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2025-06-02T10:00:00+08:00",
+    "updatedAt": "2025-06-02T10:00:00+08:00",
+    "url": "https://www.ithome.com/0/958/765.htm"
+  },
+  {
+    "id": "huawei-matebook-fold-20260530",
+    "brand": "华为",
+    "category": "laptop",
+    "title": "华为 MateBook Fold 非凡大师 — 全球首款鸿蒙折叠PC，锻碳云纹+液态金属铰链",
+    "summary": "全球首款鸿蒙折叠屏笔记本电脑，采用锻影黑锻碳工艺打造独一无二锻影云纹，创新硅系涂层素皮，乌金腰线内衬，285mm业界最大尺寸玄武水滴铰链采用锆基液态金属制作，抗拉强度超1300MPa。",
+    "constraintChange": "全球首款鸿蒙折叠PC，锻碳工艺云纹每片独一无二，锆基液态金属铰链，硅系涂层素皮",
+    "time": "2025-05-19 14:00",
+    "score": 76.5,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 22,
+      "paradigmShift": 24,
+      "cmfInnovation": 24,
+      "transferability": 14,
+      "diffusionPotential": 12
+    },
+    "visWeighted": {
+      "diffusionPotential": 1.44,
+      "recognition": 2.2,
+      "transferability": 1.12,
+      "cmfInnovation": 1.44,
+      "paradigmShift": 0.96
+    },
+    "visTotal": 7.16,
+    "facts": [
+      "发布时间：2025年5月19日",
+      "全球首款鸿蒙折叠屏笔记本电脑",
+      "锻影黑配色采用超凡锻碳工艺，每片锻影云纹独一无二",
+      "创新硅系涂层素皮，抗污耐磨",
+      "乌金腰线和乌金内衬经独特工艺淬炼",
+      "285mm业界最大尺寸玄武水滴铰链",
+      "铰链承重主轴采用锆基液态金属，抗拉强度超1300MPa",
+      "平展薄至7.3mm，重量仅1.16kg",
+      "展开后18英寸双层OLED柔性屏"
+    ],
+    "analysis": {
+      "whyItMatters": "全球首款鸿蒙折叠PC，锻碳工艺和液态金属铰链代表PC领域材料工艺巅峰，折叠形态开创笔记本新范式",
+      "transferability": "折叠屏铰链技术、锻碳工艺可迁移到平板、手机等折叠设备",
+      "risk": "定价23999元起，定位高端市场，普及门槛较高"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/laptops/matebook-fold-ultra/",
+      "capturedAt": "2025-05-19T14:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "设计竞赛网CMF设计解读",
+        "url": "https://www.shejijingsai.com/2025/05/1334467.html",
+        "supports": [
+          "product_exists",
+          "cmf_process",
+          "materials",
+          "design"
+        ]
+      }
+    ],
+    "tags": [
+      "MateBook Fold",
+      "鸿蒙折叠PC",
+      "锻碳工艺",
+      "锆基液态金属",
+      "硅系涂层素皮"
+    ],
+    "image": "https://aka.doubaocdn.com/s/P85r1wVre7",
+    "duplicateOf": null,
+    "createdAt": "2025-05-30T10:00:00+08:00",
+    "updatedAt": "2025-05-30T10:00:00+08:00",
+    "url": "https://consumer.huawei.com/cn/laptops/matebook-fold-ultra/"
+  },
+  {
+    "id": "blackshark-fengming-20260528",
+    "brand": "黑鲨",
+    "category": "audio",
+    "title": "黑鲨凤鸣耳夹式蓝牙耳机 — 首创太空音仓设计",
+    "summary": "黑鲨首款耳夹式蓝牙耳机，首创太空音仓声学结构设计，通过声学反射腔体增强声音扩散效率。单耳仅5g超轻设计，弹性钛丝耳夹+液态硅胶耳塞组合，13mm大复合振膜配合黑鲨锤骨算法优化低频。",
+    "constraintChange": "首创太空音仓声学结构设计，耳夹式佩戴+声学反射腔体创新，弹性钛丝耳夹工艺",
+    "time": "2025-05-28 11:30",
+    "score": 78,
+    "confidence": 82,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 16,
+      "paradigmShift": 20,
+      "cmfInnovation": 16,
+      "transferability": 13,
+      "diffusionPotential": 13
+    },
+    "facts": [
+      "发布时间：2025年5月28日",
+      "首创太空音仓声学结构设计",
+      "声学反射腔体增强声音扩散效率",
+      "单耳仅5g超轻设计",
+      "弹性钛丝耳夹+液态硅胶耳塞组合",
+      "耳夹开合角度达30°",
+      "13mm大复合振膜",
+      "黑鲨锤骨算法优化低频",
+      "蓝牙5.4协议",
+      "DNN自适应通话降噪",
+      "24.5小时总续航",
+      "IPX4级防水防汗",
+      "定价169元"
+    ],
+    "analysis": {
+      "whyItMatters": "首创太空音仓声学结构在耳夹式耳机中的应用，将声学反射腔体设计与耳夹式形态结合，属于百元级音频产品的形态与声学创新",
+      "transferability": "太空音仓声学设计可迁移到其他开放式耳机、骨传导耳机品类",
+      "risk": "作为黑鲨首款音频产品，品牌音频领域积累有限，长期口碑待验证"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "IT之家报道",
+      "url": "https://m.ithome.com/html/856517.htm",
+      "capturedAt": "2025-05-28T11:30:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "机锋网报道",
+        "url": "https://m.gfan.com/dm.html?tid=590603",
+        "supports": [
+          "product_exists",
+          "design",
+          "materials",
+          "price"
+        ]
+      }
+    ],
+    "tags": [
+      "凤鸣",
+      "太空音仓",
+      "耳夹式耳机",
+      "钛丝耳夹",
+      "锤骨算法"
+    ],
+    "image": "https://aka.doubaocdn.com/s/IPbI1wV8e2",
+    "duplicateOf": null,
+    "createdAt": "2026-05-28T10:00:00+08:00",
+    "updatedAt": "2026-05-28T10:00:00+08:00"
+  },
+  {
+    "id": "sony-wh1000xm6-20260527",
+    "brand": "索尼",
+    "category": "audio",
+    "title": "索尼 WH-1000XM6 — 折叠回归+MIM金属转轴",
+    "summary": "WH-1000XM6解决前代无法折叠的痛点，采用MIM金属粉末注射成型精加工转轴，实现顺滑可靠的折叠功能。无缝一体式塑料耳罩设计，磁吸收纳盒取代拉链结构，12颗麦克风+QN3降噪芯片。",
+    "constraintChange": "折叠结构回归+ MIM金属粉末注射成型转轴工艺，磁吸收纳盒取代传统拉链设计",
+    "time": "2025-05-16 14:00",
+    "score": 84,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 19,
+      "paradigmShift": 18,
+      "cmfInnovation": 19,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "facts": [
+      "发布时间：2025年5月16日",
+      "MIM金属粉末注射成型精加工转轴",
+      "折叠设计回归，解决前代无法折叠痛点",
+      "无缝一体式塑料耳罩，告别接缝",
+      "磁吸收纳盒取代拉链结构",
+      "12颗高性能麦克风（前代9颗）",
+      "QN3降噪处理器，算力提升7倍",
+      "国行定价3499元"
+    ],
+    "analysis": {
+      "whyItMatters": "折叠结构回归满足用户便携需求，MIM金属粉末注射成型工艺在耳机转轴上的应用属于精密制造技术下放",
+      "transferability": "MIM金属粉末注射成型工艺可迁移到其他折叠电子设备转轴/铰链",
+      "risk": "定价较高，与竞品相比性价比优势不明显"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "索尼中国官方发布",
+      "url": "https://www.sony.com.cn/electronics/headband-headphones/wh-1000xm6",
+      "capturedAt": "2025-05-16T14:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "快科技报道",
+        "url": "https://news.mydrivers.com/1/1047/1047934.htm",
+        "supports": [
+          "product_exists",
+          "design",
+          "materials",
+          "price"
+        ]
+      }
+    ],
+    "tags": [
+      "WH-1000XM6",
+      "MIM金属转轴",
+      "折叠设计",
+      "磁吸收纳",
+      "QN3芯片"
+    ],
+    "image": "https://aka.doubaocdn.com/s/sgzO1wUmDH",
+    "duplicateOf": null,
+    "createdAt": "2026-05-27T10:00:00+08:00",
+    "updatedAt": "2026-05-27T10:00:00+08:00"
+  },
+  {
+    "id": "ulefone-armor34pro-20260527",
+    "brand": "Ulefone",
+    "category": "phone",
+    "title": "Ulefone Armor 34 Pro — 内置DLP投影仪的三防手机",
+    "summary": "全球首款内置DLP投影仪的三防智能手机，25500mAh超大电池，IP68/IP69K防护等级，MIL-STD-810H军用级耐用性测试。6.95英寸120Hz屏幕，背面LED灯亮度达1100流明，配备夜视摄像头。",
+    "constraintChange": "内置DLP投影仪的手机形态创新，25500mAh超大电池+双散热风扇，1100流明LED灯",
+    "time": "2025-05-29 19:45",
+    "score": 86,
+    "confidence": 85,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 18,
+      "paradigmShift": 24,
+      "cmfInnovation": 18,
+      "transferability": 13,
+      "diffusionPotential": 13
+    },
+    "facts": [
+      "发布时间：2025年5月29日",
+      "内置DLP投影仪，0.2英寸DMD芯片",
+      "投影分辨率854x480，最大100英寸",
+      "25500mAh超大电池，66W快充",
+      "双2W 1300RPM散热风扇",
+      "IP68/IP69K防护，MIL-STD-810H军用级",
+      "背面LED灯亮度1100流明",
+      "OV64B 6400万像素夜视相机",
+      "机身重825克、厚32.7毫米"
+    ],
+    "analysis": {
+      "whyItMatters": "内置DLP投影仪的手机形态创新，将投影功能集成到三防手机中，拓展了户外使用场景",
+      "transferability": "内置投影技术可迁移到其他户外设备、平板等品类",
+      "risk": "机身厚重（825g/32.7mm），便携性受限，投影亮度较低（150流明）"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "IT之家报道",
+      "url": "https://m.ithome.com/html/856968.htm",
+      "capturedAt": "2025-05-29T19:45:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "搜狐科技报道",
+        "url": "https://m.sohu.com/a/899913572_362225/",
+        "supports": [
+          "product_exists",
+          "specs",
+          "design"
+        ]
+      }
+    ],
+    "tags": [
+      "Armor 34 Pro",
+      "DLP投影仪",
+      "25500mAh",
+      "三防手机",
+      "夜视相机"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2026-05-27T10:00:00+08:00",
+    "updatedAt": "2026-05-27T10:00:00+08:00"
+  },
+  {
+    "id": "cuktech-10-charger-20260527",
+    "brand": "酷态科CUKTECH",
+    "category": "charger",
+    "title": "酷态科 10号桌面充电站 — 模块化显示屏+米家联动",
+    "summary": "酷态科10号桌面充电站配备可拆卸显示屏，通过Pogo Pin触点接口连接，支持米家APP联动。3个USB-C+1个USB-A接口，多个AC输出接口，主打桌面供电场景，延续模块化接口生态布局。",
+    "constraintChange": "模块化可拆卸显示屏设计，Pogo Pin触点接口连接，充电器品类形态创新",
+    "time": "2025-05-29 10:00",
+    "score": 81,
+    "confidence": 80,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 17,
+      "paradigmShift": 20,
+      "cmfInnovation": 17,
+      "transferability": 14,
+      "diffusionPotential": 13
+    },
+    "facts": [
+      "发布时间：2025年5月29日",
+      "可拆卸显示屏设计，Pogo Pin触点接口",
+      "支持米家APP联动，小米澎湃智联协议",
+      "3个USB-C+1个USB-A输出接口",
+      "多个AC输出接口",
+      "桌面供电场景定位"
+    ],
+    "analysis": {
+      "whyItMatters": "模块化显示屏设计在桌面充电器品类中属于形态创新，Pogo Pin触点接口实现快速连接",
+      "transferability": "模块化显示屏设计可迁移到其他桌面供电设备、储能设备",
+      "risk": "模块化结构的长期可靠性和成本"
+    },
+    "primarySource": {
+      "tier": "tier1_media",
+      "name": "充电头网报道",
+      "url": "http://m.toutiao.com/group/7644391345540416042/",
+      "capturedAt": "2025-05-27T10:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier1_media",
+        "name": "米家APP产品信息",
+        "url": "http://m.toutiao.com/group/7644391345540416042/",
+        "supports": [
+          "product_exists",
+          "design",
+          "connectivity"
+        ]
+      }
+    ],
+    "tags": [
+      "10号充电站",
+      "模块化显示屏",
+      "Pogo Pin",
+      "米家联动",
+      "桌面充电"
+    ],
+    "image": "https://aka.doubaocdn.com/s/hvQx1wUmD4",
+    "duplicateOf": null,
+    "createdAt": "2026-05-27T10:00:00+08:00",
+    "updatedAt": "2026-05-27T10:00:00+08:00"
+  },
+  {
+    "id": "huawei-matebook-fold-20260524",
+    "brand": "华为",
+    "category": "computer",
+    "title": "华为 MateBook Fold 非凡大师 — 全球首款鸿蒙折叠电脑",
+    "summary": "18英寸全球最大商用折叠屏电脑，玄武水滴铰链+创新硅系涂层素皮，锻影云纹每片独一无二，开创折叠PC新范式。",
+    "constraintChange": "全球最大尺寸折叠电脑，18英寸双层OLED+玄武水滴铰链+锻影云纹独特工艺",
+    "time": "2025-05-19 14:00",
+    "score": 95,
+    "confidence": 90,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 23,
+      "paradigmShift": 24,
+      "cmfInnovation": 23,
+      "transferability": 13,
+      "diffusionPotential": 12
+    },
+    "facts": [
+      "发布时间：2025年5月19日",
+      "18英寸双层OLED柔性大屏，全球最大商用折叠屏电脑",
+      "闭合14.9mm，展开7.3mm，轻至1.16kg",
+      "全球最大尺寸玄武水滴铰链，多角度悬停",
+      "锻影云纹工艺，每片独一无二",
+      "创新硅系涂层素皮，乌金腰线/内衬",
+      "定价23999元起"
+    ],
+    "analysis": {
+      "whyItMatters": "全球首款鸿蒙折叠电脑，开创折叠PC全新品类，18英寸大屏打破笔记本形态边界",
+      "transferability": "折叠屏技术可迁移到平板、显示器等设备",
+      "risk": "定价较高，受众相对有限"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/harmonyos-computer/matebook-fold-ultimate-design/",
+      "capturedAt": "2025-05-19T14:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier0_official",
+        "name": "华为官方产品页",
+        "url": "https://consumer.huawei.com/cn/harmonyos-computer/matebook-fold-ultimate-design/",
+        "supports": [
+          "product_exists",
+          "specs",
+          "design",
+          "price"
+        ]
+      }
+    ],
+    "tags": [
+      "MateBook Fold",
+      "鸿蒙折叠电脑",
+      "18英寸",
+      "玄武水滴铰链",
+      "锻影云纹"
+    ],
+    "image": "https://aka.doubaocdn.com/s/lPgN1wTfne",
+    "duplicateOf": null,
+    "createdAt": "2025-05-24T21:00:00+08:00",
+    "updatedAt": "2025-05-24T21:00:00+08:00"
+  },
+  {
+    "id": "huawei-nova14-ultra-20260524",
+    "brand": "华为",
+    "category": "phone",
+    "title": "华为 nova 14 Ultra — 金丝银锦 高亮钛玄武架构",
+    "summary": "金丝银锦配色交融共生新美学，高亮钛玄武架构亮出可靠新高度，红枫原色影像万物本色新登场。",
+    "constraintChange": "高亮钛玄武架构，金丝银锦配色工艺创新",
+    "time": "2025-05-19 14:00",
+    "score": 85,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 20,
+      "paradigmShift": 18,
+      "cmfInnovation": 22,
+      "transferability": 13,
+      "diffusionPotential": 12
+    },
+    "facts": [
+      "发布时间：2025年5月19日",
+      "金丝银锦配色，交融共生新美学",
+      "高亮钛玄武架构",
+      "红枫原色影像",
+      "天通卫星通话 &amp;amp; 北斗卫星消息",
+      "定价4199元起"
+    ],
+    "analysis": {
+      "whyItMatters": "高亮钛玄武架构提升可靠性，金丝银锦配色工艺创新",
+      "transferability": "钛金属工艺可迁移到其他产品线",
+      "risk": "常规旗舰迭代，创新幅度相对有限"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/phones/nova14-ultra/",
+      "capturedAt": "2025-05-19T14:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier0_official",
+        "name": "华为官方产品页",
+        "url": "https://consumer.huawei.com/cn/phones/nova14-ultra/",
+        "supports": [
+          "product_exists",
+          "design",
+          "price"
+        ]
+      }
+    ],
+    "tags": [
+      "nova 14 Ultra",
+      "金丝银锦",
+      "高亮钛玄武",
+      "卫星通话"
+    ],
+    "image": "https://aka.doubaocdn.com/s/bKlR1wTfnN",
+    "duplicateOf": null,
+    "createdAt": "2025-05-24T21:00:00+08:00",
+    "updatedAt": "2025-05-24T21:00:00+08:00"
+  },
+  {
+    "id": "huawei-watch-fit4-pro-20260524",
+    "brand": "华为",
+    "category": "wearable",
+    "title": "华为 WATCH FIT 4 Pro — 钛金属表圈户外智能手表",
+    "summary": "蓝宝石玻璃大屏+钛金属表圈，户外进阶运动定位，钛金属材质下放至FIT系列。",
+    "constraintChange": "钛金属表圈+蓝宝石玻璃，高端材质下放至FIT系列",
+    "time": "2025-05-19 14:00",
+    "score": 82,
+    "confidence": 85,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 18,
+      "paradigmShift": 16,
+      "cmfInnovation": 20,
+      "transferability": 14,
+      "diffusionPotential": 14
+    },
+    "facts": [
+      "发布时间：2025年5月19日",
+      "蓝宝石玻璃大屏",
+      "钛金属表圈",
+      "户外进阶运动定位",
+      "定价2099元起"
+    ],
+    "analysis": {
+      "whyItMatters": "钛金属材质下放至FIT系列，提升中端手表质感",
+      "transferability": "钛金属工艺可普及到更多穿戴设备",
+      "risk": "常规产品迭代"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "华为官方发布会",
+      "url": "https://consumer.huawei.com/cn/wearables/watch-fit4-pro/",
+      "capturedAt": "2025-05-19T14:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier0_official",
+        "name": "华为官方产品页",
+        "url": "https://consumer.huawei.com/cn/wearables/watch-fit4-pro/",
+        "supports": [
+          "product_exists",
+          "materials",
+          "price"
+        ]
+      }
+    ],
+    "tags": [
+      "WATCH FIT 4 Pro",
+      "钛金属",
+      "蓝宝石玻璃",
+      "户外手表"
+    ],
+    "image": "",
+    "duplicateOf": null,
+    "createdAt": "2025-05-24T21:00:00+08:00",
+    "updatedAt": "2025-05-24T21:00:00+08:00"
+  },
+  {
+    "id": "samsung-fold7-20260524",
+    "brand": "三星",
+    "category": "phone",
+    "title": "三星 Galaxy Z Fold7 — 史上最薄折叠旗舰，钛金属支撑板",
+    "summary": "折叠厚度仅8.9mm，钛金属屏幕支撑板首次应用，升级版增强型装甲铝边框，超薄精工装甲铰链。",
+    "constraintChange": "史上最薄Galaxy Z Fold，钛金属支撑板+康宁大猩猩玻璃陶瓷2",
+    "time": "2025-07-09 22:00",
+    "score": 90,
+    "confidence": 88,
+    "reviewStatus": "verified",
+    "visBreakdown": {
+      "recognition": 22,
+      "paradigmShift": 22,
+      "cmfInnovation": 22,
+      "transferability": 12,
+      "diffusionPotential": 12
+    },
+    "facts": [
+      "发布时间：2025年7月9日",
+      "折叠厚度仅8.9mm，史上最薄Galaxy Z Fold",
+      "钛金属屏幕支撑板首次应用",
+      "升级版增强型装甲铝边框",
+      "超薄精工装甲铰链",
+      "康宁大猩猩玻璃陶瓷2外屏盖板",
+      "内屏8.0英寸，外屏6.5英寸"
+    ],
+    "analysis": {
+      "whyItMatters": "钛金属支撑板首次应用于折叠屏，8.9mm厚度树立行业新标杆",
+      "transferability": "钛金属轻薄化技术可迁移到其他折叠设备",
+      "risk": "超薄设计对散热和电池容量的挑战"
+    },
+    "primarySource": {
+      "tier": "tier0_official",
+      "name": "三星官方发布会",
+      "url": "https://www.samsung.com/cn/smartphones/galaxy-z-fold7/",
+      "capturedAt": "2025-07-09T22:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "tier": "tier0_official",
+        "name": "三星官方产品页",
+        "url": "https://www.samsung.com/cn/smartphones/galaxy-z-fold7/",
+        "supports": [
+          "product_exists",
+          "specs",
+          "design"
+        ]
+      }
+    ],
+    "tags": [
+      "Galaxy Z Fold7",
+      "钛金属",
+      "8.9mm超薄",
+      "装甲铝边框"
+    ],
+    "image": "https://aka.doubaocdn.com/s/GRCj1wTfne",
+    "duplicateOf": null,
+    "createdAt": "2025-05-24T21:00:00+08:00",
+    "updatedAt": "2025-05-24T21:00:00+08:00"
+  }
+]
